@@ -22,22 +22,6 @@
     "description": "Inspired by Terry’s classic holiday treat. Fine flakes of dark chocolate (stracciatella) in a chocolate orange ice cream create a sensational mouth feel with a classic holiday pairing."
   },
   {
-    "id": "ferrero-rocher",
-    "name": "Ferrero Rocher",
-    "isVegan": false,
-    "scoopStores": [
-      "fraser",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "The Earnest take on the popular confection! Roasted hazelnuts provide a lovely nutty crunch, while chocolate covered feuilletine (a french confection of thin crisp crepe) mimics the wafer shell. Creamy hazelnut-chocolate ice cream mirrors the filling in both flavour and texture. All together, these elements reach a perfect balance of nutty, chocolatey, crispy, and crunchy – a decadent ice cream for all chocolate-hazelnut lovers!"
-  },
-  {
     "id": "pumpkin-pie",
     "name": "Pumpkin Pie",
     "isVegan": false,
@@ -71,28 +55,9 @@
     "scoopStores": [
       "frances"
     ],
-    "pintStores": [
-      "northvan"
-    ],
+    "pintStores": [],
     "sandwichStores": [],
     "description": "Just like the quintessential British dessert! Bites of moist date cake are swirled with ribbons of rich toffee sauce into a warmly spiced ice cream. The result is a decadent flavour full of lovely cake texture and a delectable balance of sweet and spice."
-  },
-  {
-    "id": "vegan-cookie-butter",
-    "name": "Vegan Cookie Butter",
-    "isVegan": true,
-    "scoopStores": [
-      "fraser",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
-      "quebec",
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
   },
   {
     "id": "almond-croissant",
@@ -150,6 +115,24 @@
     ],
     "sandwichStores": [],
     "description": "Organic Chocolate Vanilla Cream Sandwich Cookies, featuring a darker chocolate flavour profile with a crisp cookie crunch. It’s all about the cookies, like a spoonful of childhood!"
+  },
+  {
+    "id": "ferrero-rocher",
+    "name": "Ferrero Rocher",
+    "isVegan": false,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "The Earnest take on the popular confection! Roasted hazelnuts provide a lovely nutty crunch, while chocolate covered feuilletine (a french confection of thin crisp crepe) mimics the wafer shell. Creamy hazelnut-chocolate ice cream mirrors the filling in both flavour and texture. All together, these elements reach a perfect balance of nutty, chocolatey, crispy, and crunchy – a decadent ice cream for all chocolate-hazelnut lovers!"
   },
   {
     "id": "london-fog",
@@ -238,7 +221,6 @@
       "northvan"
     ],
     "pintStores": [
-      "fraser",
       "quebec",
       "frances",
       "northvan"
@@ -264,6 +246,24 @@
     ],
     "sandwichStores": [],
     "description": "This flavour has been a core since day one. Our pure vanilla extract is sourced from premium slow-grown, sun-cured vanilla beans of the “Tahitian” variety. The flavour from the beans is cold-extracted to preserve its complex bouquet. These vanilla beans are brighter and more floral than the rounder, woodsier Madagascar variety."
+  },
+  {
+    "id": "vegan-cookie-butter",
+    "name": "Vegan Cookie Butter",
+    "isVegan": true,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
   },
   {
     "id": "vegan-cookies-cream",
@@ -314,8 +314,6 @@
       "northvan"
     ],
     "pintStores": [
-      "fraser",
-      "quebec",
       "frances",
       "northvan"
     ],
@@ -362,7 +360,6 @@
     "scoopStores": [],
     "pintStores": [],
     "sandwichStores": [
-      "fraser",
       "northvan"
     ],
     "description": "This flavour is perfect for amaretto lovers! Our amaretto ice cream paired with chocolate chips all sandwiched between chocolate cake and finished with a thin layer of amaretto-fudge sauce. A hint of almond extract adds extra depth, but worry not – it’s made with other natural flavours and does not contain almonds! Amaretto dregs are sourced through our friends at Sons of Vancouver Distillery."
