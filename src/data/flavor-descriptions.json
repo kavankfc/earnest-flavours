@@ -380,6 +380,11 @@
     "description": "This is the classic BC dessert bar in ice cream form! Dark chocolate chips and nanaimo bar crumble in our creamy coconut-cashew “custard” base."
   },
   {
+    "id": "vegan-oat-nog-latte",
+    "name": "Vegan Oat Nog Latte",
+    "description": "Lightly spiced and deliciously creamy eggnog base is rippled with a sweet yet strong coffee swirl. This flavour will taste just like your holiday morning coffee, just a bit colder!"
+  },
+  {
     "id": "vegan-peach-oat-crisp",
     "name": "Vegan Peach Oat Crisp",
     "description": "Beautiful Okanagan peaches from Jobst-Hof Orchards are processed in house into a delicious roasted peach compote. Swirled through a light and creamy base with a hint of cinnamon, alongside crunchy bites of oat crisp – this flavour is a wonderful balance of fruity and warm notes. Like a scoop of peach crisp a la mode!"
