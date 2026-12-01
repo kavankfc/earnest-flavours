@@ -41,7 +41,9 @@
     "id": "vegan-oat-nog-latte",
     "name": "Vegan Oat Nog Latte",
     "isVegan": true,
-    "scoopStores": [],
+    "scoopStores": [
+      "fraser"
+    ],
     "pintStores": [
       "fraser"
     ],
@@ -61,7 +63,6 @@
     "pintStores": [
       "fraser",
       "quebec",
-      "frances",
       "northvan"
     ],
     "sandwichStores": [],

@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-11-30T01:39:39.222Z",
+  "lastUpdatedAt": "2026-12-01T09:07:37.146Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated November 29, 2026 at 12pm",
+    "fraser": "Last updated November 30, 2026 at 12pm",
     "quebec": "Last updated November 29, 2026 at 12pm",
-    "frances": "Last updated November 29, 2026 at 12pm",
+    "frances": "Last updated November 30, 2026 at 12pm",
     "northvan": "Last updated November 29, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated November 29, 2026 at 12pm|fraser:Last updated November 29, 2026 at 12pm|northvan:Last updated November 29, 2026 at 12pm|quebec:Last updated November 29, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated November 30, 2026 at 12pm|fraser:Last updated November 30, 2026 at 12pm|northvan:Last updated November 29, 2026 at 12pm|quebec:Last updated November 29, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,14 +15,13 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-11-28",
-    "observedAt": "2026-11-29T00:51:25.238Z",
+    "baselineDay": "2026-11-30",
+    "observedAt": "2026-11-30T01:39:39.222Z",
     "flavorNamesByFlavorId": {
+      "butter-pecan": "Butter Pecan",
       "cardamom": "Cardamom",
-      "chocolate-orange-stracciatella": "Chocolate Orange Stracciatella",
-      "pumpkin-pie": "Pumpkin Pie",
       "rum-egg-nog": "Rum + Egg Nog",
-      "sticky-toffee-pudding": "Sticky Toffee Pudding",
+      "vegan-oat-nog-latte": "Vegan Oat Nog Latte",
       "almond-croissant": "Almond Croissant",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
@@ -46,18 +45,15 @@
     },
     "servingTypes": {
       "scoop": {
-        "cardamom": [
+        "butter-pecan": [
           "fraser"
         ],
-        "pumpkin-pie": [
+        "cardamom": [
           "fraser"
         ],
         "rum-egg-nog": [
           "fraser",
           "northvan"
-        ],
-        "sticky-toffee-pudding": [
-          "frances"
         ],
         "almond-croissant": [
           "fraser",
@@ -151,13 +147,13 @@
         ]
       },
       "pint": {
-        "chocolate-orange-stracciatella": [
-          "northvan"
-        ],
         "rum-egg-nog": [
           "fraser",
           "frances",
           "northvan"
+        ],
+        "vegan-oat-nog-latte": [
+          "fraser"
         ],
         "almond-croissant": [
           "fraser",
@@ -180,6 +176,7 @@
         "ferrero-rocher": [
           "fraser",
           "quebec",
+          "frances",
           "northvan"
         ],
         "london-fog": [
@@ -219,7 +216,6 @@
         ],
         "vegan-cookie-butter": [
           "fraser",
-          "quebec",
           "northvan"
         ],
         "vegan-cookies-cream": [
@@ -229,12 +225,7 @@
           "northvan"
         ],
         "vegan-raspberry": [
-          "fraser",
           "quebec",
-          "frances",
-          "northvan"
-        ],
-        "vegan-turtles": [
           "frances",
           "northvan"
         ],
@@ -273,63 +264,24 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-11-29",
-    "previousDay": "2026-11-28",
+    "currentDay": "2026-12-01",
+    "previousDay": "2026-11-30",
     "servingTypes": {
       "scoop": {
         "added": {
-          "butter-pecan": [
-            "fraser"
-          ]
-        },
-        "removed": {
-          "pumpkin-pie": {
-            "name": "Pumpkin Pie",
-            "storeIds": [
-              "fraser"
-            ]
-          },
-          "sticky-toffee-pudding": {
-            "name": "Sticky Toffee Pudding",
-            "storeIds": [
-              "frances"
-            ]
-          }
-        }
-      },
-      "pint": {
-        "added": {
           "vegan-oat-nog-latte": [
             "fraser"
-          ],
-          "ferrero-rocher": [
-            "frances"
           ]
         },
+        "removed": {}
+      },
+      "pint": {
+        "added": {},
         "removed": {
-          "vegan-cookie-butter": {
-            "name": "Vegan Cookie Butter",
+          "almond-croissant": {
+            "name": "Almond Croissant",
             "storeIds": [
-              "quebec"
-            ]
-          },
-          "vegan-raspberry": {
-            "name": "Vegan Raspberry",
-            "storeIds": [
-              "fraser"
-            ]
-          },
-          "chocolate-orange-stracciatella": {
-            "name": "Chocolate Orange Stracciatella",
-            "storeIds": [
-              "northvan"
-            ]
-          },
-          "vegan-turtles": {
-            "name": "Vegan Turtles",
-            "storeIds": [
-              "frances",
-              "northvan"
+              "frances"
             ]
           }
         }
@@ -343,7 +295,7 @@
   "counts": {
     "totalItems": 24,
     "iceCreamFlavors": 19,
-    "scoopItems": 18,
+    "scoopItems": 19,
     "pintItems": 16,
     "sandwichItems": 5,
     "sandwichOnlyItems": 5
