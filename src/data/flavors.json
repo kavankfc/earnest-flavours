@@ -22,30 +22,86 @@
     "description": "Our organic cardamom comes to us from our friends at the Gathering Place, a family run business on Cortes Island."
   },
   {
-    "id": "rum-egg-nog",
-    "name": "Rum + Egg Nog",
+    "id": "matcha-green-tea",
+    "name": "Matcha Green Tea",
     "isVegan": false,
     "scoopStores": [
       "fraser",
+      "quebec",
       "northvan"
     ],
     "pintStores": [
       "fraser",
+      "quebec",
       "frances",
       "northvan"
     ],
     "sandwichStores": [],
-    "description": "We’ve transformed this comforting holiday drink into a luscious ice cream perfect for the winter months. Spiced with organic nutmeg and vanilla, and finished with a generous splash of dark rum."
+    "description": "Our matcha green tea powder is supplied by Aiya and grown in Nishio, a historic tea cultivation region in Japan, from a family owned and operated farm for the last 125 years. It’s a shade-grown matcha, giving it light colour and caramel notes. Aiya are dedicated to giving back to the world through helping with the reforestation of mangrove and mahogany forests in Southeast Asia. We simply blend the matcha powder straight into our ice cream base!"
+  },
+  {
+    "id": "vegan-after-eight",
+    "name": "Vegan After Eight",
+    "isVegan": true,
+    "scoopStores": [
+      "frances",
+      "northvan"
+    ],
+    "pintStores": [
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "Crunchy chocolate and soft peppermint evoke the texture and flavour of the classic holiday treat! House-made peppermint fondant is enrobed in dark chocolate, before being generously sprinkled throughout a smooth mint-chocolate base, with sunflower butter added for depth and creaminess."
+  },
+  {
+    "id": "vegan-cookie-butter",
+    "name": "Vegan Cookie Butter",
+    "isVegan": true,
+    "scoopStores": [
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "pintStores": [
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
+  },
+  {
+    "id": "vegan-cookies-cream",
+    "name": "Vegan Cookies + Cream",
+    "isVegan": true,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "northvan"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "A vegan twist on a childhood favourite that is brimming with chunks of cookies in a creamy vanilla base. Fun fact, we make this flavour with the exact same organic chocolate sandwich cookies we use in our dairy cookies and cream!"
   },
   {
     "id": "vegan-oat-nog-latte",
     "name": "Vegan Oat Nog Latte",
     "isVegan": true,
     "scoopStores": [
-      "fraser"
+      "fraser",
+      "frances",
+      "northvan"
     ],
     "pintStores": [
-      "fraser"
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
     ],
     "sandwichStores": [],
     "description": "Lightly spiced and deliciously creamy eggnog base is rippled with a sweet yet strong coffee swirl. This flavour will taste just like your holiday morning coffee, just a bit colder!"
@@ -61,7 +117,6 @@
       "northvan"
     ],
     "pintStores": [
-      "fraser",
       "quebec",
       "northvan"
     ],
@@ -145,25 +200,6 @@
     "description": "Made with Assam and Darjeeling black tea, bergamot and vanilla, this ice cream flavour is based on the popular drink which was invented in Vancouver!"
   },
   {
-    "id": "matcha-green-tea",
-    "name": "Matcha Green Tea",
-    "isVegan": false,
-    "scoopStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "Our matcha green tea powder is supplied by Aiya and grown in Nishio, a historic tea cultivation region in Japan, from a family owned and operated farm for the last 125 years. It’s a shade-grown matcha, giving it light colour and caramel notes. Aiya are dedicated to giving back to the world through helping with the reforestation of mangrove and mahogany forests in Southeast Asia. We simply blend the matcha powder straight into our ice cream base!"
-  },
-  {
     "id": "mint-chip",
     "name": "Mint Chip",
     "isVegan": false,
@@ -181,6 +217,25 @@
     ],
     "sandwichStores": [],
     "description": "The classic mint chocolate ice cream made with lots of house made dark chocolate chips! Like peppermint patty but better. No artificial food colouring is added so it’s white, not green. Fresh and minty, with the added crunch from the dark chocolate flakes."
+  },
+  {
+    "id": "rum-egg-nog",
+    "name": "Rum + Egg Nog",
+    "isVegan": false,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "We’ve transformed this comforting holiday drink into a luscious ice cream perfect for the winter months. Spiced with organic nutmeg and vanilla, and finished with a generous splash of dark rum."
   },
   {
     "id": "salted-caramel",
@@ -212,6 +267,7 @@
       "northvan"
     ],
     "pintStores": [
+      "fraser",
       "quebec",
       "frances",
       "northvan"
@@ -237,42 +293,6 @@
     ],
     "sandwichStores": [],
     "description": "This flavour has been a core since day one. Our pure vanilla extract is sourced from premium slow-grown, sun-cured vanilla beans of the “Tahitian” variety. The flavour from the beans is cold-extracted to preserve its complex bouquet. These vanilla beans are brighter and more floral than the rounder, woodsier Madagascar variety."
-  },
-  {
-    "id": "vegan-cookie-butter",
-    "name": "Vegan Cookie Butter",
-    "isVegan": true,
-    "scoopStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
-  },
-  {
-    "id": "vegan-cookies-cream",
-    "name": "Vegan Cookies + Cream",
-    "isVegan": true,
-    "scoopStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "A vegan twist on a childhood favourite that is brimming with chunks of cookies in a creamy vanilla base. Fun fact, we make this flavour with the exact same organic chocolate sandwich cookies we use in our dairy cookies and cream!"
   },
   {
     "id": "vegan-raspberry",

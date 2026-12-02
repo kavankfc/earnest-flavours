@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-01T09:07:37.146Z",
+  "lastUpdatedAt": "2026-12-02T15:49:44.778Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated November 30, 2026 at 12pm",
-    "quebec": "Last updated November 29, 2026 at 12pm",
-    "frances": "Last updated November 30, 2026 at 12pm",
-    "northvan": "Last updated November 29, 2026 at 12pm"
+    "fraser": "Last updated December 1, 2026 at 12pm",
+    "quebec": "Last updated December 1, 2026 at 12pm",
+    "frances": "Last updated December 1, 2026 at 12pm",
+    "northvan": "Last updated December 1, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated November 30, 2026 at 12pm|fraser:Last updated November 30, 2026 at 12pm|northvan:Last updated November 29, 2026 at 12pm|quebec:Last updated November 29, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 1, 2026 at 12pm|fraser:Last updated December 1, 2026 at 12pm|northvan:Last updated December 1, 2026 at 12pm|quebec:Last updated December 1, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-11-30",
-    "observedAt": "2026-11-30T01:39:39.222Z",
+    "baselineDay": "2026-12-01",
+    "observedAt": "2026-12-01T09:07:37.146Z",
     "flavorNamesByFlavorId": {
       "butter-pecan": "Butter Pecan",
       "cardamom": "Cardamom",
@@ -54,6 +54,9 @@
         "rum-egg-nog": [
           "fraser",
           "northvan"
+        ],
+        "vegan-oat-nog-latte": [
+          "fraser"
         ],
         "almond-croissant": [
           "fraser",
@@ -158,7 +161,6 @@
         "almond-croissant": [
           "fraser",
           "quebec",
-          "frances",
           "northvan"
         ],
         "chocolate": [
@@ -264,24 +266,75 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-01",
-    "previousDay": "2026-11-30",
+    "currentDay": "2026-12-02",
+    "previousDay": "2026-12-01",
     "servingTypes": {
       "scoop": {
         "added": {
+          "vegan-after-eight": [
+            "frances",
+            "northvan"
+          ],
           "vegan-oat-nog-latte": [
+            "frances",
+            "northvan"
+          ],
+          "rum-egg-nog": [
+            "quebec",
+            "frances"
+          ]
+        },
+        "removed": {
+          "matcha-green-tea": {
+            "name": "Matcha Green Tea",
+            "storeIds": [
+              "frances"
+            ]
+          },
+          "vegan-cookie-butter": {
+            "name": "Vegan Cookie Butter",
+            "storeIds": [
+              "fraser"
+            ]
+          },
+          "vegan-cookies-cream": {
+            "name": "Vegan Cookies + Cream",
+            "storeIds": [
+              "frances"
+            ]
+          }
+        }
+      },
+      "pint": {
+        "added": {
+          "vegan-after-eight": [
+            "quebec",
+            "frances",
+            "northvan"
+          ],
+          "vegan-oat-nog-latte": [
+            "quebec",
+            "frances",
+            "northvan"
+          ],
+          "rum-egg-nog": [
+            "quebec"
+          ],
+          "strawberry": [
             "fraser"
           ]
         },
-        "removed": {}
-      },
-      "pint": {
-        "added": {},
         "removed": {
+          "vegan-cookie-butter": {
+            "name": "Vegan Cookie Butter",
+            "storeIds": [
+              "fraser"
+            ]
+          },
           "almond-croissant": {
             "name": "Almond Croissant",
             "storeIds": [
-              "frances"
+              "fraser"
             ]
           }
         }
@@ -293,10 +346,10 @@
     }
   },
   "counts": {
-    "totalItems": 24,
-    "iceCreamFlavors": 19,
-    "scoopItems": 19,
-    "pintItems": 16,
+    "totalItems": 25,
+    "iceCreamFlavors": 20,
+    "scoopItems": 20,
+    "pintItems": 17,
     "sandwichItems": 5,
     "sandwichOnlyItems": 5
   }
