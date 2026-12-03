@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-02T15:49:44.778Z",
+  "lastUpdatedAt": "2026-12-03T20:19:53.039Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 1, 2026 at 12pm",
-    "quebec": "Last updated December 1, 2026 at 12pm",
-    "frances": "Last updated December 1, 2026 at 12pm",
-    "northvan": "Last updated December 1, 2026 at 12pm"
+    "fraser": "Last updated December 2, 2026 at 12pm",
+    "quebec": "Last updated December 2, 2026 at 12pm",
+    "frances": "Last updated December 2, 2026 at 12pm",
+    "northvan": "Last updated December 2, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 1, 2026 at 12pm|fraser:Last updated December 1, 2026 at 12pm|northvan:Last updated December 1, 2026 at 12pm|quebec:Last updated December 1, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 2, 2026 at 12pm|fraser:Last updated December 2, 2026 at 12pm|northvan:Last updated December 2, 2026 at 12pm|quebec:Last updated December 2, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,25 +15,26 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-01",
-    "observedAt": "2026-12-01T09:07:37.146Z",
+    "baselineDay": "2026-12-02",
+    "observedAt": "2026-12-02T15:49:44.778Z",
     "flavorNamesByFlavorId": {
       "butter-pecan": "Butter Pecan",
       "cardamom": "Cardamom",
-      "rum-egg-nog": "Rum + Egg Nog",
+      "matcha-green-tea": "Matcha Green Tea",
+      "vegan-after-eight": "Vegan After Eight",
+      "vegan-cookie-butter": "Vegan Cookie Butter",
+      "vegan-cookies-cream": "Vegan Cookies + Cream",
       "vegan-oat-nog-latte": "Vegan Oat Nog Latte",
       "almond-croissant": "Almond Croissant",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
       "ferrero-rocher": "Ferrero Rocher",
       "london-fog": "London Fog",
-      "matcha-green-tea": "Matcha Green Tea",
       "mint-chip": "Mint Chip",
+      "rum-egg-nog": "Rum + Egg Nog",
       "salted-caramel": "Salted Caramel",
       "strawberry": "Strawberry",
       "tahitian-vanilla": "Tahitian Vanilla",
-      "vegan-cookie-butter": "Vegan Cookie Butter",
-      "vegan-cookies-cream": "Vegan Cookies + Cream",
       "vegan-raspberry": "Vegan Raspberry",
       "vegan-turtles": "Vegan Turtles",
       "whiskey-hazelnut": "Whiskey Hazelnut",
@@ -51,12 +52,29 @@
         "cardamom": [
           "fraser"
         ],
-        "rum-egg-nog": [
+        "matcha-green-tea": [
           "fraser",
+          "quebec",
+          "northvan"
+        ],
+        "vegan-after-eight": [
+          "frances",
+          "northvan"
+        ],
+        "vegan-cookie-butter": [
+          "quebec",
+          "frances",
+          "northvan"
+        ],
+        "vegan-cookies-cream": [
+          "fraser",
+          "quebec",
           "northvan"
         ],
         "vegan-oat-nog-latte": [
-          "fraser"
+          "fraser",
+          "frances",
+          "northvan"
         ],
         "almond-croissant": [
           "fraser",
@@ -88,13 +106,13 @@
           "frances",
           "northvan"
         ],
-        "matcha-green-tea": [
+        "mint-chip": [
           "fraser",
           "quebec",
           "frances",
           "northvan"
         ],
-        "mint-chip": [
+        "rum-egg-nog": [
           "fraser",
           "quebec",
           "frances",
@@ -113,18 +131,6 @@
           "northvan"
         ],
         "tahitian-vanilla": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
-        "vegan-cookie-butter": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
-        "vegan-cookies-cream": [
           "fraser",
           "quebec",
           "frances",
@@ -150,16 +156,33 @@
         ]
       },
       "pint": {
-        "rum-egg-nog": [
+        "matcha-green-tea": [
           "fraser",
+          "quebec",
+          "frances",
+          "northvan"
+        ],
+        "vegan-after-eight": [
+          "quebec",
+          "frances",
+          "northvan"
+        ],
+        "vegan-cookie-butter": [
+          "northvan"
+        ],
+        "vegan-cookies-cream": [
+          "fraser",
+          "quebec",
           "frances",
           "northvan"
         ],
         "vegan-oat-nog-latte": [
-          "fraser"
+          "fraser",
+          "quebec",
+          "frances",
+          "northvan"
         ],
         "almond-croissant": [
-          "fraser",
           "quebec",
           "northvan"
         ],
@@ -187,13 +210,13 @@
           "frances",
           "northvan"
         ],
-        "matcha-green-tea": [
+        "mint-chip": [
           "fraser",
           "quebec",
           "frances",
           "northvan"
         ],
-        "mint-chip": [
+        "rum-egg-nog": [
           "fraser",
           "quebec",
           "frances",
@@ -206,21 +229,12 @@
           "northvan"
         ],
         "strawberry": [
+          "fraser",
           "quebec",
           "frances",
           "northvan"
         ],
         "tahitian-vanilla": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
-        "vegan-cookie-butter": [
-          "fraser",
-          "northvan"
-        ],
-        "vegan-cookies-cream": [
           "fraser",
           "quebec",
           "frances",
@@ -266,41 +280,29 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-02",
-    "previousDay": "2026-12-01",
+    "currentDay": "2026-12-03",
+    "previousDay": "2026-12-02",
     "servingTypes": {
       "scoop": {
         "added": {
           "vegan-after-eight": [
-            "frances",
-            "northvan"
+            "fraser"
           ],
-          "vegan-oat-nog-latte": [
-            "frances",
-            "northvan"
-          ],
-          "rum-egg-nog": [
-            "quebec",
-            "frances"
+          "vegan-cookie-butter": [
+            "fraser"
           ]
         },
         "removed": {
-          "matcha-green-tea": {
-            "name": "Matcha Green Tea",
-            "storeIds": [
-              "frances"
-            ]
-          },
-          "vegan-cookie-butter": {
-            "name": "Vegan Cookie Butter",
+          "vegan-turtles": {
+            "name": "Vegan Turtles",
             "storeIds": [
               "fraser"
             ]
           },
-          "vegan-cookies-cream": {
-            "name": "Vegan Cookies + Cream",
+          "cardamom": {
+            "name": "Cardamom",
             "storeIds": [
-              "frances"
+              "fraser"
             ]
           }
         }
@@ -308,47 +310,38 @@
       "pint": {
         "added": {
           "vegan-after-eight": [
-            "quebec",
-            "frances",
-            "northvan"
+            "fraser"
           ],
-          "vegan-oat-nog-latte": [
-            "quebec",
-            "frances",
-            "northvan"
-          ],
-          "rum-egg-nog": [
-            "quebec"
-          ],
-          "strawberry": [
+          "vegan-raspberry": [
             "fraser"
           ]
         },
         "removed": {
-          "vegan-cookie-butter": {
-            "name": "Vegan Cookie Butter",
+          "vegan-oat-nog-latte": {
+            "name": "Vegan Oat Nog Latte",
             "storeIds": [
-              "fraser"
-            ]
-          },
-          "almond-croissant": {
-            "name": "Almond Croissant",
-            "storeIds": [
-              "fraser"
+              "frances"
             ]
           }
         }
       },
       "sandwich": {
         "added": {},
-        "removed": {}
+        "removed": {
+          "baklava-sammie": {
+            "name": "Baklava Sammie",
+            "storeIds": [
+              "frances"
+            ]
+          }
+        }
       }
     }
   },
   "counts": {
-    "totalItems": 25,
-    "iceCreamFlavors": 20,
-    "scoopItems": 20,
+    "totalItems": 24,
+    "iceCreamFlavors": 19,
+    "scoopItems": 19,
     "pintItems": 17,
     "sandwichItems": 5,
     "sandwichOnlyItems": 5
