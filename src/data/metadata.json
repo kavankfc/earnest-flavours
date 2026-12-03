@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-03T20:19:53.039Z",
+  "lastUpdatedAt": "2026-12-03T22:10:53.781Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 2, 2026 at 12pm",
+    "fraser": "Last updated December 3, 2026 at 12pm",
     "quebec": "Last updated December 2, 2026 at 12pm",
     "frances": "Last updated December 2, 2026 at 12pm",
     "northvan": "Last updated December 2, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 2, 2026 at 12pm|fraser:Last updated December 2, 2026 at 12pm|northvan:Last updated December 2, 2026 at 12pm|quebec:Last updated December 2, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 2, 2026 at 12pm|fraser:Last updated December 3, 2026 at 12pm|northvan:Last updated December 2, 2026 at 12pm|quebec:Last updated December 2, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -287,18 +287,9 @@
         "added": {
           "vegan-after-eight": [
             "fraser"
-          ],
-          "vegan-cookie-butter": [
-            "fraser"
           ]
         },
         "removed": {
-          "vegan-turtles": {
-            "name": "Vegan Turtles",
-            "storeIds": [
-              "fraser"
-            ]
-          },
           "cardamom": {
             "name": "Cardamom",
             "storeIds": [

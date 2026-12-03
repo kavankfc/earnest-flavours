@@ -47,6 +47,21 @@
     "description": "Crunchy chocolate and soft peppermint evoke the texture and flavour of the classic holiday treat! House-made peppermint fondant is enrobed in dark chocolate, before being generously sprinkled throughout a smooth mint-chocolate base, with sunflower butter added for depth and creaminess."
   },
   {
+    "id": "vegan-cookie-butter",
+    "name": "Vegan Cookie Butter",
+    "isVegan": true,
+    "scoopStores": [
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "pintStores": [
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
+  },
+  {
     "id": "vegan-cookies-cream",
     "name": "Vegan Cookies + Cream",
     "isVegan": true,
@@ -80,19 +95,6 @@
     ],
     "sandwichStores": [],
     "description": "Lightly spiced and deliciously creamy eggnog base is rippled with a sweet yet strong coffee swirl. This flavour will taste just like your holiday morning coffee, just a bit colder!"
-  },
-  {
-    "id": "vegan-turtles",
-    "name": "Vegan Turtles",
-    "isVegan": true,
-    "scoopStores": [
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [],
-    "sandwichStores": [],
-    "description": "Our take on the classic confection, an array of textures and sweet-salty flavours result in a wonderfully complex yet nostalgic ice cream. A lightly nutty pecan praline ice cream is speckled with thin chocolate flakes, salty roasted pecans, and sweet pockets of oozy caramel."
   },
   {
     "id": "almond-croissant",
@@ -283,22 +285,6 @@
     "description": "This flavour has been a core since day one. Our pure vanilla extract is sourced from premium slow-grown, sun-cured vanilla beans of the “Tahitian” variety. The flavour from the beans is cold-extracted to preserve its complex bouquet. These vanilla beans are brighter and more floral than the rounder, woodsier Madagascar variety."
   },
   {
-    "id": "vegan-cookie-butter",
-    "name": "Vegan Cookie Butter",
-    "isVegan": true,
-    "scoopStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
-  },
-  {
     "id": "vegan-raspberry",
     "name": "Vegan Raspberry",
     "isVegan": true,
@@ -316,6 +302,20 @@
     ],
     "sandwichStores": [],
     "description": "One of our original vegan flavours. Local raspberries from Mandair Farms pureed and blended into our signature vegan coconut base – it’s bright, tart, refreshing and looks as good as it tastes."
+  },
+  {
+    "id": "vegan-turtles",
+    "name": "Vegan Turtles",
+    "isVegan": true,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "pintStores": [],
+    "sandwichStores": [],
+    "description": "Our take on the classic confection, an array of textures and sweet-salty flavours result in a wonderfully complex yet nostalgic ice cream. A lightly nutty pecan praline ice cream is speckled with thin chocolate flakes, salty roasted pecans, and sweet pockets of oozy caramel."
   },
   {
     "id": "whiskey-hazelnut",
