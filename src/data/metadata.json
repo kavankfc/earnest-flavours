@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-03T22:10:53.781Z",
+  "lastUpdatedAt": "2026-12-05T02:07:23.456Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 3, 2026 at 12pm",
-    "quebec": "Last updated December 2, 2026 at 12pm",
+    "fraser": "Last updated December 4, 2026 at 12pm",
+    "quebec": "Last updated December 4, 2026 at 12pm",
     "frances": "Last updated December 2, 2026 at 12pm",
     "northvan": "Last updated December 2, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 2, 2026 at 12pm|fraser:Last updated December 3, 2026 at 12pm|northvan:Last updated December 2, 2026 at 12pm|quebec:Last updated December 2, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 2, 2026 at 12pm|fraser:Last updated December 4, 2026 at 12pm|northvan:Last updated December 2, 2026 at 12pm|quebec:Last updated December 4, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,11 +15,10 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-02",
-    "observedAt": "2026-12-02T15:49:44.778Z",
+    "baselineDay": "2026-12-03",
+    "observedAt": "2026-12-03T22:10:53.781Z",
     "flavorNamesByFlavorId": {
       "butter-pecan": "Butter Pecan",
-      "cardamom": "Cardamom",
       "matcha-green-tea": "Matcha Green Tea",
       "vegan-after-eight": "Vegan After Eight",
       "vegan-cookie-butter": "Vegan Cookie Butter",
@@ -49,15 +48,13 @@
         "butter-pecan": [
           "fraser"
         ],
-        "cardamom": [
-          "fraser"
-        ],
         "matcha-green-tea": [
           "fraser",
           "quebec",
           "northvan"
         ],
         "vegan-after-eight": [
+          "fraser",
           "frances",
           "northvan"
         ],
@@ -163,6 +160,7 @@
           "northvan"
         ],
         "vegan-after-eight": [
+          "fraser",
           "quebec",
           "frances",
           "northvan"
@@ -179,7 +177,6 @@
         "vegan-oat-nog-latte": [
           "fraser",
           "quebec",
-          "frances",
           "northvan"
         ],
         "almond-croissant": [
@@ -241,6 +238,7 @@
           "northvan"
         ],
         "vegan-raspberry": [
+          "fraser",
           "quebec",
           "frances",
           "northvan"
@@ -256,7 +254,6 @@
         "baklava-sammie": [
           "fraser",
           "quebec",
-          "frances",
           "northvan"
         ],
         "chocolate-amaretto-sammie": [
@@ -280,18 +277,20 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-03",
-    "previousDay": "2026-12-02",
+    "currentDay": "2026-12-04",
+    "previousDay": "2026-12-03",
     "servingTypes": {
       "scoop": {
-        "added": {
-          "vegan-after-eight": [
-            "fraser"
-          ]
-        },
+        "added": {},
         "removed": {
-          "cardamom": {
-            "name": "Cardamom",
+          "ferrero-rocher": {
+            "name": "Ferrero Rocher",
+            "storeIds": [
+              "quebec"
+            ]
+          },
+          "butter-pecan": {
+            "name": "Butter Pecan",
             "storeIds": [
               "fraser"
             ]
@@ -299,40 +298,26 @@
         }
       },
       "pint": {
-        "added": {
-          "vegan-after-eight": [
-            "fraser"
-          ],
-          "vegan-raspberry": [
-            "fraser"
-          ]
-        },
+        "added": {},
         "removed": {
-          "vegan-oat-nog-latte": {
-            "name": "Vegan Oat Nog Latte",
+          "almond-croissant": {
+            "name": "Almond Croissant",
             "storeIds": [
-              "frances"
+              "quebec"
             ]
           }
         }
       },
       "sandwich": {
         "added": {},
-        "removed": {
-          "baklava-sammie": {
-            "name": "Baklava Sammie",
-            "storeIds": [
-              "frances"
-            ]
-          }
-        }
+        "removed": {}
       }
     }
   },
   "counts": {
-    "totalItems": 24,
-    "iceCreamFlavors": 19,
-    "scoopItems": 19,
+    "totalItems": 23,
+    "iceCreamFlavors": 18,
+    "scoopItems": 18,
     "pintItems": 17,
     "sandwichItems": 5,
     "sandwichOnlyItems": 5
