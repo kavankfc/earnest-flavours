@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-05T02:07:23.456Z",
+  "lastUpdatedAt": "2026-12-06T01:18:19.605Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 4, 2026 at 12pm",
+    "fraser": "Last updated December 5, 2026 at 12pm",
     "quebec": "Last updated December 4, 2026 at 12pm",
     "frances": "Last updated December 2, 2026 at 12pm",
     "northvan": "Last updated December 2, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 2, 2026 at 12pm|fraser:Last updated December 4, 2026 at 12pm|northvan:Last updated December 2, 2026 at 12pm|quebec:Last updated December 4, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 2, 2026 at 12pm|fraser:Last updated December 5, 2026 at 12pm|northvan:Last updated December 2, 2026 at 12pm|quebec:Last updated December 4, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,10 +15,10 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-03",
-    "observedAt": "2026-12-03T22:10:53.781Z",
+    "baselineDay": "2026-12-04",
+    "observedAt": "2026-12-05T02:07:23.456Z",
     "flavorNamesByFlavorId": {
-      "butter-pecan": "Butter Pecan",
+      "ferrero-rocher": "Ferrero Rocher",
       "matcha-green-tea": "Matcha Green Tea",
       "vegan-after-eight": "Vegan After Eight",
       "vegan-cookie-butter": "Vegan Cookie Butter",
@@ -27,7 +27,6 @@
       "almond-croissant": "Almond Croissant",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
-      "ferrero-rocher": "Ferrero Rocher",
       "london-fog": "London Fog",
       "mint-chip": "Mint Chip",
       "rum-egg-nog": "Rum + Egg Nog",
@@ -45,8 +44,10 @@
     },
     "servingTypes": {
       "scoop": {
-        "butter-pecan": [
-          "fraser"
+        "ferrero-rocher": [
+          "fraser",
+          "frances",
+          "northvan"
         ],
         "matcha-green-tea": [
           "fraser",
@@ -86,12 +87,6 @@
           "northvan"
         ],
         "cookies-cream": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
-        "ferrero-rocher": [
           "fraser",
           "quebec",
           "frances",
@@ -153,6 +148,12 @@
         ]
       },
       "pint": {
+        "ferrero-rocher": [
+          "fraser",
+          "quebec",
+          "frances",
+          "northvan"
+        ],
         "matcha-green-tea": [
           "fraser",
           "quebec",
@@ -180,7 +181,6 @@
           "northvan"
         ],
         "almond-croissant": [
-          "quebec",
           "northvan"
         ],
         "chocolate": [
@@ -190,12 +190,6 @@
           "northvan"
         ],
         "cookies-cream": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
-        "ferrero-rocher": [
           "fraser",
           "quebec",
           "frances",
@@ -277,36 +271,33 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-04",
-    "previousDay": "2026-12-03",
+    "currentDay": "2026-12-05",
+    "previousDay": "2026-12-04",
     "servingTypes": {
       "scoop": {
-        "added": {},
+        "added": {
+          "ferrero-rocher": [
+            "quebec"
+          ]
+        },
         "removed": {
-          "ferrero-rocher": {
-            "name": "Ferrero Rocher",
-            "storeIds": [
-              "quebec"
-            ]
-          },
-          "butter-pecan": {
-            "name": "Butter Pecan",
+          "almond-croissant": {
+            "name": "Almond Croissant",
             "storeIds": [
               "fraser"
+            ]
+          },
+          "vegan-turtles": {
+            "name": "Vegan Turtles",
+            "storeIds": [
+              "quebec"
             ]
           }
         }
       },
       "pint": {
         "added": {},
-        "removed": {
-          "almond-croissant": {
-            "name": "Almond Croissant",
-            "storeIds": [
-              "quebec"
-            ]
-          }
-        }
+        "removed": {}
       },
       "sandwich": {
         "added": {},

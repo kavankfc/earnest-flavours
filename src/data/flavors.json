@@ -1,21 +1,18 @@
 [
   {
-    "id": "ferrero-rocher",
-    "name": "Ferrero Rocher",
+    "id": "almond-croissant",
+    "name": "Almond Croissant",
     "isVegan": false,
     "scoopStores": [
-      "fraser",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
       "quebec",
       "frances",
       "northvan"
     ],
+    "pintStores": [
+      "northvan"
+    ],
     "sandwichStores": [],
-    "description": "The Earnest take on the popular confection! Roasted hazelnuts provide a lovely nutty crunch, while chocolate covered feuilletine (a french confection of thin crisp crepe) mimics the wafer shell. Creamy hazelnut-chocolate ice cream mirrors the filling in both flavour and texture. All together, these elements reach a perfect balance of nutty, chocolatey, crispy, and crunchy – a decadent ice cream for all chocolate-hazelnut lovers!"
+    "description": "Double baked buttery croissant pieces with toasted almonds are folded into a light almond ice cream base. The result is a flakey, nutty, buttery, sweet toasted treat!"
   },
   {
     "id": "matcha-green-tea",
@@ -104,20 +101,17 @@
     "description": "Lightly spiced and deliciously creamy eggnog base is rippled with a sweet yet strong coffee swirl. This flavour will taste just like your holiday morning coffee, just a bit colder!"
   },
   {
-    "id": "almond-croissant",
-    "name": "Almond Croissant",
-    "isVegan": false,
+    "id": "vegan-turtles",
+    "name": "Vegan Turtles",
+    "isVegan": true,
     "scoopStores": [
       "fraser",
-      "quebec",
       "frances",
       "northvan"
     ],
-    "pintStores": [
-      "northvan"
-    ],
+    "pintStores": [],
     "sandwichStores": [],
-    "description": "Double baked buttery croissant pieces with toasted almonds are folded into a light almond ice cream base. The result is a flakey, nutty, buttery, sweet toasted treat!"
+    "description": "Our take on the classic confection, an array of textures and sweet-salty flavours result in a wonderfully complex yet nostalgic ice cream. A lightly nutty pecan praline ice cream is speckled with thin chocolate flakes, salty roasted pecans, and sweet pockets of oozy caramel."
   },
   {
     "id": "chocolate",
@@ -156,6 +150,25 @@
     ],
     "sandwichStores": [],
     "description": "Organic Chocolate Vanilla Cream Sandwich Cookies, featuring a darker chocolate flavour profile with a crisp cookie crunch. It’s all about the cookies, like a spoonful of childhood!"
+  },
+  {
+    "id": "ferrero-rocher",
+    "name": "Ferrero Rocher",
+    "isVegan": false,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "The Earnest take on the popular confection! Roasted hazelnuts provide a lovely nutty crunch, while chocolate covered feuilletine (a french confection of thin crisp crepe) mimics the wafer shell. Creamy hazelnut-chocolate ice cream mirrors the filling in both flavour and texture. All together, these elements reach a perfect balance of nutty, chocolatey, crispy, and crunchy – a decadent ice cream for all chocolate-hazelnut lovers!"
   },
   {
     "id": "london-fog",
@@ -289,20 +302,6 @@
     ],
     "sandwichStores": [],
     "description": "One of our original vegan flavours. Local raspberries from Mandair Farms pureed and blended into our signature vegan coconut base – it’s bright, tart, refreshing and looks as good as it tastes."
-  },
-  {
-    "id": "vegan-turtles",
-    "name": "Vegan Turtles",
-    "isVegan": true,
-    "scoopStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [],
-    "sandwichStores": [],
-    "description": "Our take on the classic confection, an array of textures and sweet-salty flavours result in a wonderfully complex yet nostalgic ice cream. A lightly nutty pecan praline ice cream is speckled with thin chocolate flakes, salty roasted pecans, and sweet pockets of oozy caramel."
   },
   {
     "id": "whiskey-hazelnut",
