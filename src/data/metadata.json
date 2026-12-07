@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-06T01:18:19.605Z",
+  "lastUpdatedAt": "2026-12-07T01:30:46.952Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 5, 2026 at 12pm",
-    "quebec": "Last updated December 4, 2026 at 12pm",
-    "frances": "Last updated December 2, 2026 at 12pm",
-    "northvan": "Last updated December 2, 2026 at 12pm"
+    "fraser": "Last updated December 6, 2026 at 12pm",
+    "quebec": "Last updated December 6, 2026 at 12pm",
+    "frances": "Last updated December 6, 2026 at 12pm",
+    "northvan": "Last updated December 6, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 2, 2026 at 12pm|fraser:Last updated December 5, 2026 at 12pm|northvan:Last updated December 2, 2026 at 12pm|quebec:Last updated December 4, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 6, 2026 at 12pm|fraser:Last updated December 6, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 6, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,18 +15,19 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-04",
-    "observedAt": "2026-12-05T02:07:23.456Z",
+    "baselineDay": "2026-12-05",
+    "observedAt": "2026-12-06T01:18:19.605Z",
     "flavorNamesByFlavorId": {
-      "ferrero-rocher": "Ferrero Rocher",
+      "almond-croissant": "Almond Croissant",
       "matcha-green-tea": "Matcha Green Tea",
       "vegan-after-eight": "Vegan After Eight",
       "vegan-cookie-butter": "Vegan Cookie Butter",
       "vegan-cookies-cream": "Vegan Cookies + Cream",
       "vegan-oat-nog-latte": "Vegan Oat Nog Latte",
-      "almond-croissant": "Almond Croissant",
+      "vegan-turtles": "Vegan Turtles",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
+      "ferrero-rocher": "Ferrero Rocher",
       "london-fog": "London Fog",
       "mint-chip": "Mint Chip",
       "rum-egg-nog": "Rum + Egg Nog",
@@ -34,7 +35,6 @@
       "strawberry": "Strawberry",
       "tahitian-vanilla": "Tahitian Vanilla",
       "vegan-raspberry": "Vegan Raspberry",
-      "vegan-turtles": "Vegan Turtles",
       "whiskey-hazelnut": "Whiskey Hazelnut",
       "baklava-sammie": "Baklava Sammie",
       "chocolate-amaretto-sammie": "Chocolate Amaretto Sammie",
@@ -44,8 +44,8 @@
     },
     "servingTypes": {
       "scoop": {
-        "ferrero-rocher": [
-          "fraser",
+        "almond-croissant": [
+          "quebec",
           "frances",
           "northvan"
         ],
@@ -74,9 +74,8 @@
           "frances",
           "northvan"
         ],
-        "almond-croissant": [
+        "vegan-turtles": [
           "fraser",
-          "quebec",
           "frances",
           "northvan"
         ],
@@ -87,6 +86,12 @@
           "northvan"
         ],
         "cookies-cream": [
+          "fraser",
+          "quebec",
+          "frances",
+          "northvan"
+        ],
+        "ferrero-rocher": [
           "fraser",
           "quebec",
           "frances",
@@ -134,12 +139,6 @@
           "frances",
           "northvan"
         ],
-        "vegan-turtles": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
         "whiskey-hazelnut": [
           "fraser",
           "quebec",
@@ -148,10 +147,7 @@
         ]
       },
       "pint": {
-        "ferrero-rocher": [
-          "fraser",
-          "quebec",
-          "frances",
+        "almond-croissant": [
           "northvan"
         ],
         "matcha-green-tea": [
@@ -180,9 +176,6 @@
           "quebec",
           "northvan"
         ],
-        "almond-croissant": [
-          "northvan"
-        ],
         "chocolate": [
           "fraser",
           "quebec",
@@ -190,6 +183,12 @@
           "northvan"
         ],
         "cookies-cream": [
+          "fraser",
+          "quebec",
+          "frances",
+          "northvan"
+        ],
+        "ferrero-rocher": [
           "fraser",
           "quebec",
           "frances",
@@ -271,12 +270,12 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-05",
-    "previousDay": "2026-12-04",
+    "currentDay": "2026-12-06",
+    "previousDay": "2026-12-05",
     "servingTypes": {
       "scoop": {
         "added": {
-          "ferrero-rocher": [
+          "vegan-oat-nog-latte": [
             "quebec"
           ]
         },
@@ -284,33 +283,55 @@
           "almond-croissant": {
             "name": "Almond Croissant",
             "storeIds": [
-              "fraser"
-            ]
-          },
-          "vegan-turtles": {
-            "name": "Vegan Turtles",
-            "storeIds": [
-              "quebec"
+              "frances"
             ]
           }
         }
       },
       "pint": {
-        "added": {},
-        "removed": {}
+        "added": {
+          "vegan-oat-nog-latte": [
+            "frances"
+          ]
+        },
+        "removed": {
+          "ferrero-rocher": {
+            "name": "Ferrero Rocher",
+            "storeIds": [
+              "northvan"
+            ]
+          },
+          "almond-croissant": {
+            "name": "Almond Croissant",
+            "storeIds": [
+              "northvan"
+            ]
+          }
+        }
       },
       "sandwich": {
-        "added": {},
-        "removed": {}
+        "added": {
+          "pumpkin-cheesecake-sammies": [
+            "fraser"
+          ]
+        },
+        "removed": {
+          "baklava-sammie": {
+            "name": "Baklava Sammie",
+            "storeIds": [
+              "fraser"
+            ]
+          }
+        }
       }
     }
   },
   "counts": {
-    "totalItems": 23,
+    "totalItems": 24,
     "iceCreamFlavors": 18,
     "scoopItems": 18,
-    "pintItems": 17,
-    "sandwichItems": 5,
-    "sandwichOnlyItems": 5
+    "pintItems": 16,
+    "sandwichItems": 6,
+    "sandwichOnlyItems": 6
   }
 }

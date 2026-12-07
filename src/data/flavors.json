@@ -5,12 +5,9 @@
     "isVegan": false,
     "scoopStores": [
       "quebec",
-      "frances",
       "northvan"
     ],
-    "pintStores": [
-      "northvan"
-    ],
+    "pintStores": [],
     "sandwichStores": [],
     "description": "Double baked buttery croissant pieces with toasted almonds are folded into a light almond ice cream base. The result is a flakey, nutty, buttery, sweet toasted treat!"
   },
@@ -84,23 +81,6 @@
     "description": "A vegan twist on a childhood favourite that is brimming with chunks of cookies in a creamy vanilla base. Fun fact, we make this flavour with the exact same organic chocolate sandwich cookies we use in our dairy cookies and cream!"
   },
   {
-    "id": "vegan-oat-nog-latte",
-    "name": "Vegan Oat Nog Latte",
-    "isVegan": true,
-    "scoopStores": [
-      "fraser",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
-      "quebec",
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "Lightly spiced and deliciously creamy eggnog base is rippled with a sweet yet strong coffee swirl. This flavour will taste just like your holiday morning coffee, just a bit colder!"
-  },
-  {
     "id": "vegan-turtles",
     "name": "Vegan Turtles",
     "isVegan": true,
@@ -164,8 +144,7 @@
     "pintStores": [
       "fraser",
       "quebec",
-      "frances",
-      "northvan"
+      "frances"
     ],
     "sandwichStores": [],
     "description": "The Earnest take on the popular confection! Roasted hazelnuts provide a lovely nutty crunch, while chocolate covered feuilletine (a french confection of thin crisp crepe) mimics the wafer shell. Creamy hazelnut-chocolate ice cream mirrors the filling in both flavour and texture. All together, these elements reach a perfect balance of nutty, chocolatey, crispy, and crunchy – a decadent ice cream for all chocolate-hazelnut lovers!"
@@ -285,6 +264,25 @@
     "description": "This flavour has been a core since day one. Our pure vanilla extract is sourced from premium slow-grown, sun-cured vanilla beans of the “Tahitian” variety. The flavour from the beans is cold-extracted to preserve its complex bouquet. These vanilla beans are brighter and more floral than the rounder, woodsier Madagascar variety."
   },
   {
+    "id": "vegan-oat-nog-latte",
+    "name": "Vegan Oat Nog Latte",
+    "isVegan": true,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "Lightly spiced and deliciously creamy eggnog base is rippled with a sweet yet strong coffee swirl. This flavour will taste just like your holiday morning coffee, just a bit colder!"
+  },
+  {
     "id": "vegan-raspberry",
     "name": "Vegan Raspberry",
     "isVegan": true,
@@ -329,7 +327,6 @@
     "scoopStores": [],
     "pintStores": [],
     "sandwichStores": [
-      "fraser",
       "quebec",
       "northvan"
     ],
@@ -359,6 +356,17 @@
       "northvan"
     ],
     "description": "Our take on a classic ice cream sandwich. Tahitian vanilla ice cream is sandwiched between chocolate cake and finished with a thin layer of fudge sauce. This flavour never goes out of style!"
+  },
+  {
+    "id": "pumpkin-cheesecake-sammies",
+    "name": "Pumpkin Cheesecake Sammies",
+    "isVegan": false,
+    "scoopStores": [],
+    "pintStores": [],
+    "sandwichStores": [
+      "fraser"
+    ],
+    "description": "A pumpkin spice treat for our cheesecake lovers to celebrate the holiday season! Spiced pumpkin base is swirled with chunks of rich cheesecake and sealed between soft vanilla cake with a sweet caramel sauce. Spiced and sweet with a bite of cheesy goodness!"
   },
   {
     "id": "vegan-coconut-dulce-latte-sammie",
