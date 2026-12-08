@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-07T01:30:46.952Z",
+  "lastUpdatedAt": "2026-12-08T06:34:38.242Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 6, 2026 at 12pm",
-    "quebec": "Last updated December 6, 2026 at 12pm",
+    "fraser": "Last updated December 7, 2026 at 12pm",
+    "quebec": "Last updated December 7, 2026 at 12pm",
     "frances": "Last updated December 6, 2026 at 12pm",
     "northvan": "Last updated December 6, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 6, 2026 at 12pm|fraser:Last updated December 6, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 6, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 6, 2026 at 12pm|fraser:Last updated December 7, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 7, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,15 +15,14 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-05",
-    "observedAt": "2026-12-06T01:18:19.605Z",
+    "baselineDay": "2026-12-06",
+    "observedAt": "2026-12-07T01:30:46.952Z",
     "flavorNamesByFlavorId": {
       "almond-croissant": "Almond Croissant",
       "matcha-green-tea": "Matcha Green Tea",
       "vegan-after-eight": "Vegan After Eight",
       "vegan-cookie-butter": "Vegan Cookie Butter",
       "vegan-cookies-cream": "Vegan Cookies + Cream",
-      "vegan-oat-nog-latte": "Vegan Oat Nog Latte",
       "vegan-turtles": "Vegan Turtles",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
@@ -34,11 +33,13 @@
       "salted-caramel": "Salted Caramel",
       "strawberry": "Strawberry",
       "tahitian-vanilla": "Tahitian Vanilla",
+      "vegan-oat-nog-latte": "Vegan Oat Nog Latte",
       "vegan-raspberry": "Vegan Raspberry",
       "whiskey-hazelnut": "Whiskey Hazelnut",
       "baklava-sammie": "Baklava Sammie",
       "chocolate-amaretto-sammie": "Chocolate Amaretto Sammie",
       "classic-sammie": "Classic Sammie",
+      "pumpkin-cheesecake-sammies": "Pumpkin Cheesecake Sammies",
       "vegan-coconut-dulce-latte-sammie": "Vegan Coconut Dulce Latte Sammie",
       "vegan-grasshopper-pie-sammie": "Vegan Grasshopper Pie Sammie"
     },
@@ -46,7 +47,6 @@
       "scoop": {
         "almond-croissant": [
           "quebec",
-          "frances",
           "northvan"
         ],
         "matcha-green-tea": [
@@ -67,11 +67,6 @@
         "vegan-cookies-cream": [
           "fraser",
           "quebec",
-          "northvan"
-        ],
-        "vegan-oat-nog-latte": [
-          "fraser",
-          "frances",
           "northvan"
         ],
         "vegan-turtles": [
@@ -133,6 +128,12 @@
           "frances",
           "northvan"
         ],
+        "vegan-oat-nog-latte": [
+          "fraser",
+          "quebec",
+          "frances",
+          "northvan"
+        ],
         "vegan-raspberry": [
           "fraser",
           "quebec",
@@ -147,9 +148,6 @@
         ]
       },
       "pint": {
-        "almond-croissant": [
-          "northvan"
-        ],
         "matcha-green-tea": [
           "fraser",
           "quebec",
@@ -171,11 +169,6 @@
           "frances",
           "northvan"
         ],
-        "vegan-oat-nog-latte": [
-          "fraser",
-          "quebec",
-          "northvan"
-        ],
         "chocolate": [
           "fraser",
           "quebec",
@@ -191,8 +184,7 @@
         "ferrero-rocher": [
           "fraser",
           "quebec",
-          "frances",
-          "northvan"
+          "frances"
         ],
         "london-fog": [
           "fraser",
@@ -230,6 +222,12 @@
           "frances",
           "northvan"
         ],
+        "vegan-oat-nog-latte": [
+          "fraser",
+          "quebec",
+          "frances",
+          "northvan"
+        ],
         "vegan-raspberry": [
           "fraser",
           "quebec",
@@ -245,7 +243,6 @@
       },
       "sandwich": {
         "baklava-sammie": [
-          "fraser",
           "quebec",
           "northvan"
         ],
@@ -257,6 +254,9 @@
           "quebec",
           "frances",
           "northvan"
+        ],
+        "pumpkin-cheesecake-sammies": [
+          "fraser"
         ],
         "vegan-coconut-dulce-latte-sammie": [
           "northvan"
@@ -270,59 +270,27 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-06",
-    "previousDay": "2026-12-05",
+    "currentDay": "2026-12-07",
+    "previousDay": "2026-12-06",
     "servingTypes": {
       "scoop": {
-        "added": {
-          "vegan-oat-nog-latte": [
-            "quebec"
-          ]
-        },
+        "added": {},
         "removed": {
           "almond-croissant": {
             "name": "Almond Croissant",
             "storeIds": [
-              "frances"
+              "quebec"
             ]
           }
         }
       },
       "pint": {
-        "added": {
-          "vegan-oat-nog-latte": [
-            "frances"
-          ]
-        },
-        "removed": {
-          "ferrero-rocher": {
-            "name": "Ferrero Rocher",
-            "storeIds": [
-              "northvan"
-            ]
-          },
-          "almond-croissant": {
-            "name": "Almond Croissant",
-            "storeIds": [
-              "northvan"
-            ]
-          }
-        }
+        "added": {},
+        "removed": {}
       },
       "sandwich": {
-        "added": {
-          "pumpkin-cheesecake-sammies": [
-            "fraser"
-          ]
-        },
-        "removed": {
-          "baklava-sammie": {
-            "name": "Baklava Sammie",
-            "storeIds": [
-              "fraser"
-            ]
-          }
-        }
+        "added": {},
+        "removed": {}
       }
     }
   },
