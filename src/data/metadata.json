@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-08T06:34:38.242Z",
+  "lastUpdatedAt": "2026-12-09T04:22:24.122Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 7, 2026 at 12pm",
+    "fraser": "Last updated December 8, 2026 at 12pm",
     "quebec": "Last updated December 7, 2026 at 12pm",
     "frances": "Last updated December 6, 2026 at 12pm",
     "northvan": "Last updated December 6, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 6, 2026 at 12pm|fraser:Last updated December 7, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 7, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 6, 2026 at 12pm|fraser:Last updated December 8, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 7, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-06",
-    "observedAt": "2026-12-07T01:30:46.952Z",
+    "baselineDay": "2026-12-07",
+    "observedAt": "2026-12-08T06:34:38.242Z",
     "flavorNamesByFlavorId": {
       "almond-croissant": "Almond Croissant",
       "matcha-green-tea": "Matcha Green Tea",
@@ -46,7 +46,6 @@
     "servingTypes": {
       "scoop": {
         "almond-croissant": [
-          "quebec",
           "northvan"
         ],
         "matcha-green-tea": [
@@ -270,16 +269,20 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-07",
-    "previousDay": "2026-12-06",
+    "currentDay": "2026-12-08",
+    "previousDay": "2026-12-07",
     "servingTypes": {
       "scoop": {
-        "added": {},
+        "added": {
+          "vegan-cookie-butter": [
+            "fraser"
+          ]
+        },
         "removed": {
-          "almond-croissant": {
-            "name": "Almond Croissant",
+          "vegan-turtles": {
+            "name": "Vegan Turtles",
             "storeIds": [
-              "quebec"
+              "fraser"
             ]
           }
         }
