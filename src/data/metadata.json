@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-09T04:22:24.122Z",
+  "lastUpdatedAt": "2026-12-10T08:36:55.703Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
     "fraser": "Last updated December 8, 2026 at 12pm",
     "quebec": "Last updated December 7, 2026 at 12pm",
-    "frances": "Last updated December 6, 2026 at 12pm",
+    "frances": "Last updated December 9, 2026 at 12pm",
     "northvan": "Last updated December 6, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 6, 2026 at 12pm|fraser:Last updated December 8, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 7, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 9, 2026 at 12pm|fraser:Last updated December 8, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 7, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,13 +15,12 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-07",
-    "observedAt": "2026-12-08T06:34:38.242Z",
+    "baselineDay": "2026-12-09",
+    "observedAt": "2026-12-09T04:22:24.122Z",
     "flavorNamesByFlavorId": {
       "almond-croissant": "Almond Croissant",
       "matcha-green-tea": "Matcha Green Tea",
       "vegan-after-eight": "Vegan After Eight",
-      "vegan-cookie-butter": "Vegan Cookie Butter",
       "vegan-cookies-cream": "Vegan Cookies + Cream",
       "vegan-turtles": "Vegan Turtles",
       "chocolate": "Chocolate",
@@ -33,6 +32,7 @@
       "salted-caramel": "Salted Caramel",
       "strawberry": "Strawberry",
       "tahitian-vanilla": "Tahitian Vanilla",
+      "vegan-cookie-butter": "Vegan Cookie Butter",
       "vegan-oat-nog-latte": "Vegan Oat Nog Latte",
       "vegan-raspberry": "Vegan Raspberry",
       "whiskey-hazelnut": "Whiskey Hazelnut",
@@ -58,18 +58,12 @@
           "frances",
           "northvan"
         ],
-        "vegan-cookie-butter": [
-          "quebec",
-          "frances",
-          "northvan"
-        ],
         "vegan-cookies-cream": [
           "fraser",
           "quebec",
           "northvan"
         ],
         "vegan-turtles": [
-          "fraser",
           "frances",
           "northvan"
         ],
@@ -127,6 +121,12 @@
           "frances",
           "northvan"
         ],
+        "vegan-cookie-butter": [
+          "fraser",
+          "quebec",
+          "frances",
+          "northvan"
+        ],
         "vegan-oat-nog-latte": [
           "fraser",
           "quebec",
@@ -157,9 +157,6 @@
           "fraser",
           "quebec",
           "frances",
-          "northvan"
-        ],
-        "vegan-cookie-butter": [
           "northvan"
         ],
         "vegan-cookies-cream": [
@@ -219,6 +216,9 @@
           "fraser",
           "quebec",
           "frances",
+          "northvan"
+        ],
+        "vegan-cookie-butter": [
           "northvan"
         ],
         "vegan-oat-nog-latte": [
@@ -269,20 +269,16 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-08",
-    "previousDay": "2026-12-07",
+    "currentDay": "2026-12-10",
+    "previousDay": "2026-12-09",
     "servingTypes": {
       "scoop": {
-        "added": {
-          "vegan-cookie-butter": [
-            "fraser"
-          ]
-        },
+        "added": {},
         "removed": {
           "vegan-turtles": {
             "name": "Vegan Turtles",
             "storeIds": [
-              "fraser"
+              "frances"
             ]
           }
         }
@@ -292,7 +288,11 @@
         "removed": {}
       },
       "sandwich": {
-        "added": {},
+        "added": {
+          "pumpkin-cheesecake-sammies": [
+            "frances"
+          ]
+        },
         "removed": {}
       }
     }

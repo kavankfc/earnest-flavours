@@ -69,7 +69,6 @@
     "name": "Vegan Turtles",
     "isVegan": true,
     "scoopStores": [
-      "frances",
       "northvan"
     ],
     "pintStores": [],
@@ -363,7 +362,8 @@
     "scoopStores": [],
     "pintStores": [],
     "sandwichStores": [
-      "fraser"
+      "fraser",
+      "frances"
     ],
     "description": "A pumpkin spice treat for our cheesecake lovers to celebrate the holiday season! Spiced pumpkin base is swirled with chunks of rich cheesecake and sealed between soft vanilla cake with a sweet caramel sauce. Spiced and sweet with a bite of cheesy goodness!"
   },
