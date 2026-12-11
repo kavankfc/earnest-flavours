@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-10T08:36:55.703Z",
+  "lastUpdatedAt": "2026-12-11T09:53:46.523Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
     "fraser": "Last updated December 8, 2026 at 12pm",
-    "quebec": "Last updated December 7, 2026 at 12pm",
-    "frances": "Last updated December 9, 2026 at 12pm",
+    "quebec": "Last updated December 10, 2026 at 12pm",
+    "frances": "Last updated December 10, 2026 at 12pm",
     "northvan": "Last updated December 6, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 9, 2026 at 12pm|fraser:Last updated December 8, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 7, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 10, 2026 at 12pm|fraser:Last updated December 8, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 10, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-09",
-    "observedAt": "2026-12-09T04:22:24.122Z",
+    "baselineDay": "2026-12-10",
+    "observedAt": "2026-12-10T08:36:55.703Z",
     "flavorNamesByFlavorId": {
       "almond-croissant": "Almond Croissant",
       "matcha-green-tea": "Matcha Green Tea",
@@ -64,7 +64,6 @@
           "northvan"
         ],
         "vegan-turtles": [
-          "frances",
           "northvan"
         ],
         "chocolate": [
@@ -255,7 +254,8 @@
           "northvan"
         ],
         "pumpkin-cheesecake-sammies": [
-          "fraser"
+          "fraser",
+          "frances"
         ],
         "vegan-coconut-dulce-latte-sammie": [
           "northvan"
@@ -269,30 +269,33 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-10",
-    "previousDay": "2026-12-09",
+    "currentDay": "2026-12-11",
+    "previousDay": "2026-12-10",
     "servingTypes": {
       "scoop": {
+        "added": {
+          "matcha-green-tea": [
+            "frances"
+          ],
+          "vegan-cookies-cream": [
+            "frances"
+          ]
+        },
+        "removed": {}
+      },
+      "pint": {
         "added": {},
         "removed": {
-          "vegan-turtles": {
-            "name": "Vegan Turtles",
+          "whiskey-hazelnut": {
+            "name": "Whiskey Hazelnut",
             "storeIds": [
-              "frances"
+              "quebec"
             ]
           }
         }
       },
-      "pint": {
-        "added": {},
-        "removed": {}
-      },
       "sandwich": {
-        "added": {
-          "pumpkin-cheesecake-sammies": [
-            "frances"
-          ]
-        },
+        "added": {},
         "removed": {}
       }
     }
