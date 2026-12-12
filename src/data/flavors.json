@@ -11,8 +11,8 @@
     "description": "Double baked buttery croissant pieces with toasted almonds are folded into a light almond ice cream base. The result is a flakey, nutty, buttery, sweet toasted treat!"
   },
   {
-    "id": "vegan-after-eight",
-    "name": "Vegan After Eight",
+    "id": "vegan-cookie-butter",
+    "name": "Vegan Cookie Butter",
     "isVegan": true,
     "scoopStores": [
       "fraser",
@@ -20,13 +20,10 @@
       "northvan"
     ],
     "pintStores": [
-      "fraser",
-      "quebec",
-      "frances",
       "northvan"
     ],
     "sandwichStores": [],
-    "description": "Crunchy chocolate and soft peppermint evoke the texture and flavour of the classic holiday treat! House-made peppermint fondant is enrobed in dark chocolate, before being generously sprinkled throughout a smooth mint-chocolate base, with sunflower butter added for depth and creaminess."
+    "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
   },
   {
     "id": "vegan-turtles",
@@ -229,8 +226,8 @@
     "description": "This flavour has been a core since day one. Our pure vanilla extract is sourced from premium slow-grown, sun-cured vanilla beans of the “Tahitian” variety. The flavour from the beans is cold-extracted to preserve its complex bouquet. These vanilla beans are brighter and more floral than the rounder, woodsier Madagascar variety."
   },
   {
-    "id": "vegan-cookie-butter",
-    "name": "Vegan Cookie Butter",
+    "id": "vegan-after-eight",
+    "name": "Vegan After Eight",
     "isVegan": true,
     "scoopStores": [
       "fraser",
@@ -239,10 +236,13 @@
       "northvan"
     ],
     "pintStores": [
+      "fraser",
+      "quebec",
+      "frances",
       "northvan"
     ],
     "sandwichStores": [],
-    "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
+    "description": "Crunchy chocolate and soft peppermint evoke the texture and flavour of the classic holiday treat! House-made peppermint fondant is enrobed in dark chocolate, before being generously sprinkled throughout a smooth mint-chocolate base, with sunflower butter added for depth and creaminess."
   },
   {
     "id": "vegan-cookies-cream",
@@ -313,6 +313,7 @@
     ],
     "pintStores": [
       "fraser",
+      "quebec",
       "frances",
       "northvan"
     ],
