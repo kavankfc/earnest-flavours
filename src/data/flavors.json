@@ -327,7 +327,6 @@
     "scoopStores": [],
     "pintStores": [],
     "sandwichStores": [
-      "quebec",
       "northvan"
     ],
     "description": "Fluffy vanilla cake paired with our Baklava Ice Cream – buttery layers of phyllo pastry and nuggets of spiced nuts are generously scattered through a lightly spiced honey base. Like a slice of honey-drenched baklava made into an ice cream sammie!"
@@ -365,6 +364,7 @@
     "pintStores": [],
     "sandwichStores": [
       "fraser",
+      "quebec",
       "frances"
     ],
     "description": "A pumpkin spice treat for our cheesecake lovers to celebrate the holiday season! Spiced pumpkin base is swirled with chunks of rich cheesecake and sealed between soft vanilla cake with a sweet caramel sauce. Spiced and sweet with a bite of cheesy goodness!"

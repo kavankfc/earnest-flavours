@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-12T10:19:57.518Z",
+  "lastUpdatedAt": "2026-12-13T08:14:18.577Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
     "fraser": "Last updated December 8, 2026 at 12pm",
-    "quebec": "Last updated December 11, 2026 at 12pm",
+    "quebec": "Last updated December 12, 2026 at 12pm",
     "frances": "Last updated December 10, 2026 at 12pm",
     "northvan": "Last updated December 6, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 10, 2026 at 12pm|fraser:Last updated December 8, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 11, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 10, 2026 at 12pm|fraser:Last updated December 8, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 12, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,11 +15,11 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-11",
-    "observedAt": "2026-12-11T09:53:46.523Z",
+    "baselineDay": "2026-12-12",
+    "observedAt": "2026-12-12T10:19:57.518Z",
     "flavorNamesByFlavorId": {
       "almond-croissant": "Almond Croissant",
-      "vegan-after-eight": "Vegan After Eight",
+      "vegan-cookie-butter": "Vegan Cookie Butter",
       "vegan-turtles": "Vegan Turtles",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
@@ -31,7 +31,7 @@
       "salted-caramel": "Salted Caramel",
       "strawberry": "Strawberry",
       "tahitian-vanilla": "Tahitian Vanilla",
-      "vegan-cookie-butter": "Vegan Cookie Butter",
+      "vegan-after-eight": "Vegan After Eight",
       "vegan-cookies-cream": "Vegan Cookies + Cream",
       "vegan-oat-nog-latte": "Vegan Oat Nog Latte",
       "vegan-raspberry": "Vegan Raspberry",
@@ -48,7 +48,7 @@
         "almond-croissant": [
           "northvan"
         ],
-        "vegan-after-eight": [
+        "vegan-cookie-butter": [
           "fraser",
           "frances",
           "northvan"
@@ -116,7 +116,7 @@
           "frances",
           "northvan"
         ],
-        "vegan-cookie-butter": [
+        "vegan-after-eight": [
           "fraser",
           "quebec",
           "frances",
@@ -148,10 +148,7 @@
         ]
       },
       "pint": {
-        "vegan-after-eight": [
-          "fraser",
-          "quebec",
-          "frances",
+        "vegan-cookie-butter": [
           "northvan"
         ],
         "chocolate": [
@@ -213,7 +210,10 @@
           "frances",
           "northvan"
         ],
-        "vegan-cookie-butter": [
+        "vegan-after-eight": [
+          "fraser",
+          "quebec",
+          "frances",
           "northvan"
         ],
         "vegan-cookies-cream": [
@@ -236,6 +236,7 @@
         ],
         "whiskey-hazelnut": [
           "fraser",
+          "quebec",
           "frances",
           "northvan"
         ]
@@ -270,35 +271,31 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-12",
-    "previousDay": "2026-12-11",
+    "currentDay": "2026-12-13",
+    "previousDay": "2026-12-12",
     "servingTypes": {
       "scoop": {
+        "added": {},
+        "removed": {}
+      },
+      "pint": {
+        "added": {},
+        "removed": {}
+      },
+      "sandwich": {
         "added": {
-          "vegan-after-eight": [
+          "pumpkin-cheesecake-sammies": [
             "quebec"
           ]
         },
         "removed": {
-          "vegan-cookie-butter": {
-            "name": "Vegan Cookie Butter",
+          "baklava-sammie": {
+            "name": "Baklava Sammie",
             "storeIds": [
               "quebec"
             ]
           }
         }
-      },
-      "pint": {
-        "added": {
-          "whiskey-hazelnut": [
-            "quebec"
-          ]
-        },
-        "removed": {}
-      },
-      "sandwich": {
-        "added": {},
-        "removed": {}
       }
     }
   },
