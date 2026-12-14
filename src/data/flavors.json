@@ -15,8 +15,6 @@
     "name": "Vegan Cookie Butter",
     "isVegan": true,
     "scoopStores": [
-      "fraser",
-      "frances",
       "northvan"
     ],
     "pintStores": [

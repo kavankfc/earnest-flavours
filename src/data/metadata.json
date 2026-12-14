@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-13T08:14:18.577Z",
+  "lastUpdatedAt": "2026-12-14T08:47:04.896Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 8, 2026 at 12pm",
-    "quebec": "Last updated December 12, 2026 at 12pm",
-    "frances": "Last updated December 10, 2026 at 12pm",
+    "fraser": "Last updated December 13, 2026 at 12pm",
+    "quebec": "Last updated December 13, 2026 at 12pm",
+    "frances": "Last updated December 13, 2026 at 12pm",
     "northvan": "Last updated December 6, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 10, 2026 at 12pm|fraser:Last updated December 8, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 12, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 13, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-12",
-    "observedAt": "2026-12-12T10:19:57.518Z",
+    "baselineDay": "2026-12-13",
+    "observedAt": "2026-12-13T08:14:18.577Z",
     "flavorNamesByFlavorId": {
       "almond-croissant": "Almond Croissant",
       "vegan-cookie-butter": "Vegan Cookie Butter",
@@ -243,7 +243,6 @@
       },
       "sandwich": {
         "baklava-sammie": [
-          "quebec",
           "northvan"
         ],
         "chocolate-amaretto-sammie": [
@@ -257,6 +256,7 @@
         ],
         "pumpkin-cheesecake-sammies": [
           "fraser",
+          "quebec",
           "frances"
         ],
         "vegan-coconut-dulce-latte-sammie": [
@@ -271,31 +271,28 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-13",
-    "previousDay": "2026-12-12",
+    "currentDay": "2026-12-14",
+    "previousDay": "2026-12-13",
     "servingTypes": {
       "scoop": {
         "added": {},
-        "removed": {}
+        "removed": {
+          "vegan-cookie-butter": {
+            "name": "Vegan Cookie Butter",
+            "storeIds": [
+              "fraser",
+              "frances"
+            ]
+          }
+        }
       },
       "pint": {
         "added": {},
         "removed": {}
       },
       "sandwich": {
-        "added": {
-          "pumpkin-cheesecake-sammies": [
-            "quebec"
-          ]
-        },
-        "removed": {
-          "baklava-sammie": {
-            "name": "Baklava Sammie",
-            "storeIds": [
-              "quebec"
-            ]
-          }
-        }
+        "added": {},
+        "removed": {}
       }
     }
   },
