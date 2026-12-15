@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-14T08:47:04.896Z",
+  "lastUpdatedAt": "2026-12-15T14:50:24.050Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
     "fraser": "Last updated December 13, 2026 at 12pm",
     "quebec": "Last updated December 13, 2026 at 12pm",
     "frances": "Last updated December 13, 2026 at 12pm",
-    "northvan": "Last updated December 6, 2026 at 12pm"
+    "northvan": "Last updated December 14, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 13, 2026 at 12pm|northvan:Last updated December 6, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 13, 2026 at 12pm|northvan:Last updated December 14, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-13",
-    "observedAt": "2026-12-13T08:14:18.577Z",
+    "baselineDay": "2026-12-14",
+    "observedAt": "2026-12-14T08:47:04.896Z",
     "flavorNamesByFlavorId": {
       "almond-croissant": "Almond Croissant",
       "vegan-cookie-butter": "Vegan Cookie Butter",
@@ -49,8 +49,6 @@
           "northvan"
         ],
         "vegan-cookie-butter": [
-          "fraser",
-          "frances",
           "northvan"
         ],
         "vegan-turtles": [
@@ -271,24 +269,30 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-14",
-    "previousDay": "2026-12-13",
+    "currentDay": "2026-12-15",
+    "previousDay": "2026-12-14",
     "servingTypes": {
       "scoop": {
         "added": {},
         "removed": {
-          "vegan-cookie-butter": {
-            "name": "Vegan Cookie Butter",
+          "almond-croissant": {
+            "name": "Almond Croissant",
             "storeIds": [
-              "fraser",
-              "frances"
+              "northvan"
             ]
           }
         }
       },
       "pint": {
         "added": {},
-        "removed": {}
+        "removed": {
+          "vegan-cookie-butter": {
+            "name": "Vegan Cookie Butter",
+            "storeIds": [
+              "northvan"
+            ]
+          }
+        }
       },
       "sandwich": {
         "added": {},
@@ -297,10 +301,10 @@
     }
   },
   "counts": {
-    "totalItems": 24,
-    "iceCreamFlavors": 18,
-    "scoopItems": 18,
-    "pintItems": 16,
+    "totalItems": 23,
+    "iceCreamFlavors": 17,
+    "scoopItems": 17,
+    "pintItems": 15,
     "sandwichItems": 6,
     "sandwichOnlyItems": 6
   }

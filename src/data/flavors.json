@@ -1,25 +1,12 @@
 [
   {
-    "id": "almond-croissant",
-    "name": "Almond Croissant",
-    "isVegan": false,
-    "scoopStores": [
-      "northvan"
-    ],
-    "pintStores": [],
-    "sandwichStores": [],
-    "description": "Double baked buttery croissant pieces with toasted almonds are folded into a light almond ice cream base. The result is a flakey, nutty, buttery, sweet toasted treat!"
-  },
-  {
     "id": "vegan-cookie-butter",
     "name": "Vegan Cookie Butter",
     "isVegan": true,
     "scoopStores": [
       "northvan"
     ],
-    "pintStores": [
-      "northvan"
-    ],
+    "pintStores": [],
     "sandwichStores": [],
     "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
   },
