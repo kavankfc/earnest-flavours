@@ -1,27 +1,5 @@
 [
   {
-    "id": "vegan-cookie-butter",
-    "name": "Vegan Cookie Butter",
-    "isVegan": true,
-    "scoopStores": [
-      "northvan"
-    ],
-    "pintStores": [],
-    "sandwichStores": [],
-    "description": "House-made speculoos cookies are combined in a variety of ways into this delectable ice cream! Rich cookie butter sauce is swirled throughout a light cookie base, alongside a sprinkle of crisp cookie crumble."
-  },
-  {
-    "id": "vegan-turtles",
-    "name": "Vegan Turtles",
-    "isVegan": true,
-    "scoopStores": [
-      "northvan"
-    ],
-    "pintStores": [],
-    "sandwichStores": [],
-    "description": "Our take on the classic confection, an array of textures and sweet-salty flavours result in a wonderfully complex yet nostalgic ice cream. A lightly nutty pecan praline ice cream is speckled with thin chocolate flakes, salty roasted pecans, and sweet pockets of oozy caramel."
-  },
-  {
     "id": "chocolate",
     "name": "Chocolate",
     "isVegan": false,

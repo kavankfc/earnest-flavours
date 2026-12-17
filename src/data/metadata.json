@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-15T14:50:24.050Z",
+  "lastUpdatedAt": "2026-12-17T23:11:04.505Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 13, 2026 at 12pm",
+    "fraser": "Last updated December 17, 2026 at 12pm",
     "quebec": "Last updated December 13, 2026 at 12pm",
     "frances": "Last updated December 13, 2026 at 12pm",
-    "northvan": "Last updated December 14, 2026 at 12pm"
+    "northvan": "Last updated December 17, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 13, 2026 at 12pm|northvan:Last updated December 14, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 17, 2026 at 12pm|northvan:Last updated December 17, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,10 +15,9 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-14",
-    "observedAt": "2026-12-14T08:47:04.896Z",
+    "baselineDay": "2026-12-16",
+    "observedAt": "2026-12-15T14:50:24.050Z",
     "flavorNamesByFlavorId": {
-      "almond-croissant": "Almond Croissant",
       "vegan-cookie-butter": "Vegan Cookie Butter",
       "vegan-turtles": "Vegan Turtles",
       "chocolate": "Chocolate",
@@ -45,9 +44,6 @@
     },
     "servingTypes": {
       "scoop": {
-        "almond-croissant": [
-          "northvan"
-        ],
         "vegan-cookie-butter": [
           "northvan"
         ],
@@ -146,9 +142,6 @@
         ]
       },
       "pint": {
-        "vegan-cookie-butter": [
-          "northvan"
-        ],
         "chocolate": [
           "fraser",
           "quebec",
@@ -269,14 +262,20 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-15",
-    "previousDay": "2026-12-14",
+    "currentDay": "2026-12-17",
+    "previousDay": "2026-12-16",
     "servingTypes": {
       "scoop": {
         "added": {},
         "removed": {
-          "almond-croissant": {
-            "name": "Almond Croissant",
+          "vegan-cookie-butter": {
+            "name": "Vegan Cookie Butter",
+            "storeIds": [
+              "northvan"
+            ]
+          },
+          "vegan-turtles": {
+            "name": "Vegan Turtles",
             "storeIds": [
               "northvan"
             ]
@@ -285,14 +284,7 @@
       },
       "pint": {
         "added": {},
-        "removed": {
-          "vegan-cookie-butter": {
-            "name": "Vegan Cookie Butter",
-            "storeIds": [
-              "northvan"
-            ]
-          }
-        }
+        "removed": {}
       },
       "sandwich": {
         "added": {},
@@ -301,9 +293,9 @@
     }
   },
   "counts": {
-    "totalItems": 23,
-    "iceCreamFlavors": 17,
-    "scoopItems": 17,
+    "totalItems": 21,
+    "iceCreamFlavors": 15,
+    "scoopItems": 15,
     "pintItems": 15,
     "sandwichItems": 6,
     "sandwichOnlyItems": 6
