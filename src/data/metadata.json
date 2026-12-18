@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-17T23:11:04.505Z",
+  "lastUpdatedAt": "2026-12-18T23:11:43.889Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
     "fraser": "Last updated December 17, 2026 at 12pm",
     "quebec": "Last updated December 13, 2026 at 12pm",
     "frances": "Last updated December 13, 2026 at 12pm",
-    "northvan": "Last updated December 17, 2026 at 12pm"
+    "northvan": "Last updated December 18, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 17, 2026 at 12pm|northvan:Last updated December 17, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 17, 2026 at 12pm|northvan:Last updated December 18, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,11 +15,9 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-16",
-    "observedAt": "2026-12-15T14:50:24.050Z",
+    "baselineDay": "2026-12-17",
+    "observedAt": "2026-12-17T23:11:04.505Z",
     "flavorNamesByFlavorId": {
-      "vegan-cookie-butter": "Vegan Cookie Butter",
-      "vegan-turtles": "Vegan Turtles",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
       "ferrero-rocher": "Ferrero Rocher",
@@ -44,12 +42,6 @@
     },
     "servingTypes": {
       "scoop": {
-        "vegan-cookie-butter": [
-          "northvan"
-        ],
-        "vegan-turtles": [
-          "northvan"
-        ],
         "chocolate": [
           "fraser",
           "quebec",
@@ -262,28 +254,19 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-17",
-    "previousDay": "2026-12-16",
+    "currentDay": "2026-12-18",
+    "previousDay": "2026-12-17",
     "servingTypes": {
       "scoop": {
         "added": {},
-        "removed": {
-          "vegan-cookie-butter": {
-            "name": "Vegan Cookie Butter",
-            "storeIds": [
-              "northvan"
-            ]
-          },
-          "vegan-turtles": {
-            "name": "Vegan Turtles",
-            "storeIds": [
-              "northvan"
-            ]
-          }
-        }
+        "removed": {}
       },
       "pint": {
-        "added": {},
+        "added": {
+          "ferrero-rocher": [
+            "northvan"
+          ]
+        },
         "removed": {}
       },
       "sandwich": {
