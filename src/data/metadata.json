@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-18T23:11:43.889Z",
+  "lastUpdatedAt": "2026-12-20T02:02:28.464Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
     "fraser": "Last updated December 17, 2026 at 12pm",
     "quebec": "Last updated December 13, 2026 at 12pm",
     "frances": "Last updated December 13, 2026 at 12pm",
-    "northvan": "Last updated December 18, 2026 at 12pm"
+    "northvan": "Last updated December 19, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 17, 2026 at 12pm|northvan:Last updated December 18, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 17, 2026 at 12pm|northvan:Last updated December 19, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-17",
-    "observedAt": "2026-12-17T23:11:04.505Z",
+    "baselineDay": "2026-12-18",
+    "observedAt": "2026-12-18T23:11:43.889Z",
     "flavorNamesByFlavorId": {
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
@@ -149,7 +149,8 @@
         "ferrero-rocher": [
           "fraser",
           "quebec",
-          "frances"
+          "frances",
+          "northvan"
         ],
         "london-fog": [
           "fraser",
@@ -254,33 +255,40 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-18",
-    "previousDay": "2026-12-17",
+    "currentDay": "2026-12-19",
+    "previousDay": "2026-12-18",
     "servingTypes": {
       "scoop": {
         "added": {},
         "removed": {}
       },
       "pint": {
-        "added": {
-          "ferrero-rocher": [
-            "northvan"
-          ]
-        },
+        "added": {},
         "removed": {}
       },
       "sandwich": {
-        "added": {},
-        "removed": {}
+        "added": {
+          "vegan-grasshopper-pie-sammie": [
+            "northvan"
+          ]
+        },
+        "removed": {
+          "vegan-coconut-dulce-latte-sammie": {
+            "name": "Vegan Coconut Dulce Latte Sammie",
+            "storeIds": [
+              "northvan"
+            ]
+          }
+        }
       }
     }
   },
   "counts": {
-    "totalItems": 21,
+    "totalItems": 20,
     "iceCreamFlavors": 15,
     "scoopItems": 15,
     "pintItems": 15,
-    "sandwichItems": 6,
-    "sandwichOnlyItems": 6
+    "sandwichItems": 5,
+    "sandwichOnlyItems": 5
   }
 }

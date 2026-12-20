@@ -334,17 +334,6 @@
     "description": "A pumpkin spice treat for our cheesecake lovers to celebrate the holiday season! Spiced pumpkin base is swirled with chunks of rich cheesecake and sealed between soft vanilla cake with a sweet caramel sauce. Spiced and sweet with a bite of cheesy goodness!"
   },
   {
-    "id": "vegan-coconut-dulce-latte-sammie",
-    "name": "Vegan Coconut Dulce Latte Sammie",
-    "isVegan": true,
-    "scoopStores": [],
-    "pintStores": [],
-    "sandwichStores": [
-      "northvan"
-    ],
-    "description": "Strong, creamy coffee balanced by the sweetness of our house-made coconut dulce sauce! Finished with a crunchy coconut streusel and toasted coconut flake for an extra bite of toasty deliciousness."
-  },
-  {
     "id": "vegan-grasshopper-pie-sammie",
     "name": "Vegan Grasshopper Pie Sammie",
     "isVegan": true,
@@ -353,7 +342,8 @@
     "sandwichStores": [
       "fraser",
       "quebec",
-      "frances"
+      "frances",
+      "northvan"
     ],
     "description": "This vegan flavours pays homage to the classic Grasshopper Pie. Fluffy mint ice cream with our signature chocolate cream cookies throughout sandwiched between a rich fudgey layer and chocolate cake."
   }
