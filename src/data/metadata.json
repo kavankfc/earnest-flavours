@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-20T02:02:28.464Z",
+  "lastUpdatedAt": "2026-12-22T23:59:05.477Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
     "fraser": "Last updated December 17, 2026 at 12pm",
     "quebec": "Last updated December 13, 2026 at 12pm",
     "frances": "Last updated December 13, 2026 at 12pm",
-    "northvan": "Last updated December 19, 2026 at 12pm"
+    "northvan": "Last updated December 22, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 17, 2026 at 12pm|northvan:Last updated December 19, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 17, 2026 at 12pm|northvan:Last updated December 22, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-18",
-    "observedAt": "2026-12-18T23:11:43.889Z",
+    "baselineDay": "2026-12-21",
+    "observedAt": "2026-12-20T02:02:28.464Z",
     "flavorNamesByFlavorId": {
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
@@ -37,7 +37,6 @@
       "chocolate-amaretto-sammie": "Chocolate Amaretto Sammie",
       "classic-sammie": "Classic Sammie",
       "pumpkin-cheesecake-sammies": "Pumpkin Cheesecake Sammies",
-      "vegan-coconut-dulce-latte-sammie": "Vegan Coconut Dulce Latte Sammie",
       "vegan-grasshopper-pie-sammie": "Vegan Grasshopper Pie Sammie"
     },
     "servingTypes": {
@@ -243,43 +242,37 @@
           "quebec",
           "frances"
         ],
-        "vegan-coconut-dulce-latte-sammie": [
-          "northvan"
-        ],
         "vegan-grasshopper-pie-sammie": [
           "fraser",
           "quebec",
-          "frances"
+          "frances",
+          "northvan"
         ]
       }
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-19",
-    "previousDay": "2026-12-18",
+    "currentDay": "2026-12-22",
+    "previousDay": "2026-12-21",
     "servingTypes": {
       "scoop": {
         "added": {},
-        "removed": {}
+        "removed": {
+          "vegan-after-eight": {
+            "name": "Vegan After Eight",
+            "storeIds": [
+              "northvan"
+            ]
+          }
+        }
       },
       "pint": {
         "added": {},
         "removed": {}
       },
       "sandwich": {
-        "added": {
-          "vegan-grasshopper-pie-sammie": [
-            "northvan"
-          ]
-        },
-        "removed": {
-          "vegan-coconut-dulce-latte-sammie": {
-            "name": "Vegan Coconut Dulce Latte Sammie",
-            "storeIds": [
-              "northvan"
-            ]
-          }
-        }
+        "added": {},
+        "removed": {}
       }
     }
   },
