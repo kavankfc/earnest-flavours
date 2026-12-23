@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-22T23:59:05.477Z",
+  "lastUpdatedAt": "2026-12-23T23:53:07.105Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 17, 2026 at 12pm",
-    "quebec": "Last updated December 13, 2026 at 12pm",
-    "frances": "Last updated December 13, 2026 at 12pm",
-    "northvan": "Last updated December 22, 2026 at 12pm"
+    "fraser": "Last updated December 23, 2026 at 12pm",
+    "quebec": "Last updated December 23, 2026 at 12pm",
+    "frances": "Last updated December 23, 2026 at 12pm",
+    "northvan": "Last updated December 23, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 13, 2026 at 12pm|fraser:Last updated December 17, 2026 at 12pm|northvan:Last updated December 22, 2026 at 12pm|quebec:Last updated December 13, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 23, 2026 at 12pm|fraser:Last updated December 23, 2026 at 12pm|northvan:Last updated December 23, 2026 at 12pm|quebec:Last updated December 23, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,9 +15,10 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-21",
-    "observedAt": "2026-12-20T02:02:28.464Z",
+    "baselineDay": "2026-12-22",
+    "observedAt": "2026-12-22T23:59:05.477Z",
     "flavorNamesByFlavorId": {
+      "vegan-after-eight": "Vegan After Eight",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
       "ferrero-rocher": "Ferrero Rocher",
@@ -28,7 +29,6 @@
       "salted-caramel": "Salted Caramel",
       "strawberry": "Strawberry",
       "tahitian-vanilla": "Tahitian Vanilla",
-      "vegan-after-eight": "Vegan After Eight",
       "vegan-cookies-cream": "Vegan Cookies + Cream",
       "vegan-oat-nog-latte": "Vegan Oat Nog Latte",
       "vegan-raspberry": "Vegan Raspberry",
@@ -41,6 +41,11 @@
     },
     "servingTypes": {
       "scoop": {
+        "vegan-after-eight": [
+          "fraser",
+          "quebec",
+          "frances"
+        ],
         "chocolate": [
           "fraser",
           "quebec",
@@ -96,12 +101,6 @@
           "northvan"
         ],
         "tahitian-vanilla": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
-        "vegan-after-eight": [
           "fraser",
           "quebec",
           "frances",
@@ -133,6 +132,12 @@
         ]
       },
       "pint": {
+        "vegan-after-eight": [
+          "fraser",
+          "quebec",
+          "frances",
+          "northvan"
+        ],
         "chocolate": [
           "fraser",
           "quebec",
@@ -188,12 +193,6 @@
           "northvan"
         ],
         "tahitian-vanilla": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
-        "vegan-after-eight": [
           "fraser",
           "quebec",
           "frances",
@@ -252,19 +251,12 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-22",
-    "previousDay": "2026-12-21",
+    "currentDay": "2026-12-23",
+    "previousDay": "2026-12-22",
     "servingTypes": {
       "scoop": {
         "added": {},
-        "removed": {
-          "vegan-after-eight": {
-            "name": "Vegan After Eight",
-            "storeIds": [
-              "northvan"
-            ]
-          }
-        }
+        "removed": {}
       },
       "pint": {
         "added": {},
