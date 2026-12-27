@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-23T23:53:07.105Z",
+  "lastUpdatedAt": "2026-12-27T23:20:51.195Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 23, 2026 at 12pm",
-    "quebec": "Last updated December 23, 2026 at 12pm",
-    "frances": "Last updated December 23, 2026 at 12pm",
-    "northvan": "Last updated December 23, 2026 at 12pm"
+    "fraser": "Last updated December 27, 2026 at 12pm",
+    "quebec": "Last updated December 27, 2026 at 12pm",
+    "frances": "Last updated December 27, 2026 at 12pm",
+    "northvan": "Last updated December 27, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 23, 2026 at 12pm|fraser:Last updated December 23, 2026 at 12pm|northvan:Last updated December 23, 2026 at 12pm|quebec:Last updated December 23, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 27, 2026 at 12pm|fraser:Last updated December 27, 2026 at 12pm|northvan:Last updated December 27, 2026 at 12pm|quebec:Last updated December 27, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-22",
-    "observedAt": "2026-12-22T23:59:05.477Z",
+    "baselineDay": "2026-12-26",
+    "observedAt": "2026-12-23T23:53:07.105Z",
     "flavorNamesByFlavorId": {
       "vegan-after-eight": "Vegan After Eight",
       "chocolate": "Chocolate",
@@ -251,8 +251,8 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-23",
-    "previousDay": "2026-12-22",
+    "currentDay": "2026-12-27",
+    "previousDay": "2026-12-26",
     "servingTypes": {
       "scoop": {
         "added": {},
@@ -260,7 +260,14 @@
       },
       "pint": {
         "added": {},
-        "removed": {}
+        "removed": {
+          "vegan-after-eight": {
+            "name": "Vegan After Eight",
+            "storeIds": [
+              "fraser"
+            ]
+          }
+        }
       },
       "sandwich": {
         "added": {},
