@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-29T02:38:51.630Z",
+  "lastUpdatedAt": "2026-12-29T04:46:13.675Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 27, 2026 at 12pm",
+    "fraser": "Last updated December 28, 2026 at 12pm",
     "quebec": "Last updated December 28, 2026 at 12pm",
     "frances": "Last updated December 27, 2026 at 12pm",
     "northvan": "Last updated December 28, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 27, 2026 at 12pm|fraser:Last updated December 27, 2026 at 12pm|northvan:Last updated December 28, 2026 at 12pm|quebec:Last updated December 28, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 27, 2026 at 12pm|fraser:Last updated December 28, 2026 at 12pm|northvan:Last updated December 28, 2026 at 12pm|quebec:Last updated December 28, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -279,17 +279,28 @@
         }
       },
       "sandwich": {
-        "added": {},
-        "removed": {}
+        "added": {
+          "vegan-hot-chocolate-cookie-crunch-sammie": [
+            "fraser"
+          ]
+        },
+        "removed": {
+          "vegan-grasshopper-pie-sammie": {
+            "name": "Vegan Grasshopper Pie Sammie",
+            "storeIds": [
+              "fraser"
+            ]
+          }
+        }
       }
     }
   },
   "counts": {
-    "totalItems": 20,
+    "totalItems": 21,
     "iceCreamFlavors": 15,
     "scoopItems": 15,
     "pintItems": 15,
-    "sandwichItems": 5,
-    "sandwichOnlyItems": 5
+    "sandwichItems": 6,
+    "sandwichOnlyItems": 6
   }
 }

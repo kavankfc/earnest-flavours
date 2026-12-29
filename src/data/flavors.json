@@ -333,11 +333,21 @@
     "scoopStores": [],
     "pintStores": [],
     "sandwichStores": [
-      "fraser",
       "quebec",
       "frances",
       "northvan"
     ],
     "description": "This vegan flavours pays homage to the classic Grasshopper Pie. Fluffy mint ice cream with our signature chocolate cream cookies throughout sandwiched between a rich fudgey layer and chocolate cake."
+  },
+  {
+    "id": "vegan-hot-chocolate-cookie-crunch-sammie",
+    "name": "Vegan Hot Chocolate Cookie Crunch Sammie",
+    "isVegan": true,
+    "scoopStores": [],
+    "pintStores": [],
+    "sandwichStores": [
+      "fraser"
+    ],
+    "description": "Like an oreo cookie dipped in hot chocolate! Rich chocolate ice cream is sprinkled with chocolate cookie crumble chunks and fluffy vegan marshmallows. Topped with a layer of fudge sauce and even more marshmallows and cookie crumb – this sammie is a delectable mix of textures, perfect for any chocolate lover!"
   }
 ]
