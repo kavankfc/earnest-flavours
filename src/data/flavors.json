@@ -1,5 +1,21 @@
 [
   {
+    "id": "ferrero-rocher",
+    "name": "Ferrero Rocher",
+    "isVegan": false,
+    "scoopStores": [
+      "frances"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "frances",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "The Earnest take on the popular confection! Roasted hazelnuts provide a lovely nutty crunch, while chocolate covered feuilletine (a french confection of thin crisp crepe) mimics the wafer shell. Creamy hazelnut-chocolate ice cream mirrors the filling in both flavour and texture. All together, these elements reach a perfect balance of nutty, chocolatey, crispy, and crunchy – a decadent ice cream for all chocolate-hazelnut lovers!"
+  },
+  {
     "id": "vegan-after-eight",
     "name": "Vegan After Eight",
     "isVegan": true,
@@ -9,9 +25,7 @@
       "frances"
     ],
     "pintStores": [
-      "quebec",
-      "frances",
-      "northvan"
+      "frances"
     ],
     "sandwichStores": [],
     "description": "Crunchy chocolate and soft peppermint evoke the texture and flavour of the classic holiday treat! House-made peppermint fondant is enrobed in dark chocolate, before being generously sprinkled throughout a smooth mint-chocolate base, with sunflower butter added for depth and creaminess."
@@ -53,25 +67,6 @@
     ],
     "sandwichStores": [],
     "description": "Organic Chocolate Vanilla Cream Sandwich Cookies, featuring a darker chocolate flavour profile with a crisp cookie crunch. It’s all about the cookies, like a spoonful of childhood!"
-  },
-  {
-    "id": "ferrero-rocher",
-    "name": "Ferrero Rocher",
-    "isVegan": false,
-    "scoopStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "The Earnest take on the popular confection! Roasted hazelnuts provide a lovely nutty crunch, while chocolate covered feuilletine (a french confection of thin crisp crepe) mimics the wafer shell. Creamy hazelnut-chocolate ice cream mirrors the filling in both flavour and texture. All together, these elements reach a perfect balance of nutty, chocolatey, crispy, and crunchy – a decadent ice cream for all chocolate-hazelnut lovers!"
   },
   {
     "id": "london-fog",

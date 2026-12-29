@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-27T23:20:51.195Z",
+  "lastUpdatedAt": "2026-12-29T02:38:51.630Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
     "fraser": "Last updated December 27, 2026 at 12pm",
-    "quebec": "Last updated December 27, 2026 at 12pm",
+    "quebec": "Last updated December 28, 2026 at 12pm",
     "frances": "Last updated December 27, 2026 at 12pm",
-    "northvan": "Last updated December 27, 2026 at 12pm"
+    "northvan": "Last updated December 28, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 27, 2026 at 12pm|fraser:Last updated December 27, 2026 at 12pm|northvan:Last updated December 27, 2026 at 12pm|quebec:Last updated December 27, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 27, 2026 at 12pm|fraser:Last updated December 27, 2026 at 12pm|northvan:Last updated December 28, 2026 at 12pm|quebec:Last updated December 28, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-26",
-    "observedAt": "2026-12-23T23:53:07.105Z",
+    "baselineDay": "2026-12-27",
+    "observedAt": "2026-12-27T23:20:51.195Z",
     "flavorNamesByFlavorId": {
       "vegan-after-eight": "Vegan After Eight",
       "chocolate": "Chocolate",
@@ -133,7 +133,6 @@
       },
       "pint": {
         "vegan-after-eight": [
-          "fraser",
           "quebec",
           "frances",
           "northvan"
@@ -251,12 +250,21 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-27",
-    "previousDay": "2026-12-26",
+    "currentDay": "2026-12-28",
+    "previousDay": "2026-12-27",
     "servingTypes": {
       "scoop": {
         "added": {},
-        "removed": {}
+        "removed": {
+          "ferrero-rocher": {
+            "name": "Ferrero Rocher",
+            "storeIds": [
+              "fraser",
+              "quebec",
+              "northvan"
+            ]
+          }
+        }
       },
       "pint": {
         "added": {},
@@ -264,7 +272,8 @@
           "vegan-after-eight": {
             "name": "Vegan After Eight",
             "storeIds": [
-              "fraser"
+              "quebec",
+              "northvan"
             ]
           }
         }
