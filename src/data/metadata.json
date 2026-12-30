@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-29T04:46:13.675Z",
+  "lastUpdatedAt": "2026-12-30T03:35:30.980Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
     "fraser": "Last updated December 28, 2026 at 12pm",
-    "quebec": "Last updated December 28, 2026 at 12pm",
+    "quebec": "Last updated December 29, 2026 at 12pm",
     "frances": "Last updated December 27, 2026 at 12pm",
     "northvan": "Last updated December 28, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 27, 2026 at 12pm|fraser:Last updated December 28, 2026 at 12pm|northvan:Last updated December 28, 2026 at 12pm|quebec:Last updated December 28, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 27, 2026 at 12pm|fraser:Last updated December 28, 2026 at 12pm|northvan:Last updated December 28, 2026 at 12pm|quebec:Last updated December 29, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,13 +15,13 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-27",
-    "observedAt": "2026-12-27T23:20:51.195Z",
+    "baselineDay": "2026-12-28",
+    "observedAt": "2026-12-29T04:46:13.675Z",
     "flavorNamesByFlavorId": {
+      "ferrero-rocher": "Ferrero Rocher",
       "vegan-after-eight": "Vegan After Eight",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
-      "ferrero-rocher": "Ferrero Rocher",
       "london-fog": "London Fog",
       "matcha-green-tea": "Matcha Green Tea",
       "mint-chip": "Mint Chip",
@@ -37,10 +37,14 @@
       "chocolate-amaretto-sammie": "Chocolate Amaretto Sammie",
       "classic-sammie": "Classic Sammie",
       "pumpkin-cheesecake-sammies": "Pumpkin Cheesecake Sammies",
-      "vegan-grasshopper-pie-sammie": "Vegan Grasshopper Pie Sammie"
+      "vegan-grasshopper-pie-sammie": "Vegan Grasshopper Pie Sammie",
+      "vegan-hot-chocolate-cookie-crunch-sammie": "Vegan Hot Chocolate Cookie Crunch Sammie"
     },
     "servingTypes": {
       "scoop": {
+        "ferrero-rocher": [
+          "frances"
+        ],
         "vegan-after-eight": [
           "fraser",
           "quebec",
@@ -53,12 +57,6 @@
           "northvan"
         ],
         "cookies-cream": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
-        "ferrero-rocher": [
           "fraser",
           "quebec",
           "frances",
@@ -132,10 +130,14 @@
         ]
       },
       "pint": {
-        "vegan-after-eight": [
+        "ferrero-rocher": [
+          "fraser",
           "quebec",
           "frances",
           "northvan"
+        ],
+        "vegan-after-eight": [
+          "frances"
         ],
         "chocolate": [
           "fraser",
@@ -144,12 +146,6 @@
           "northvan"
         ],
         "cookies-cream": [
-          "fraser",
-          "quebec",
-          "frances",
-          "northvan"
-        ],
-        "ferrero-rocher": [
           "fraser",
           "quebec",
           "frances",
@@ -241,64 +237,49 @@
           "frances"
         ],
         "vegan-grasshopper-pie-sammie": [
-          "fraser",
           "quebec",
           "frances",
           "northvan"
+        ],
+        "vegan-hot-chocolate-cookie-crunch-sammie": [
+          "fraser"
         ]
       }
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-28",
-    "previousDay": "2026-12-27",
+    "currentDay": "2026-12-29",
+    "previousDay": "2026-12-28",
     "servingTypes": {
       "scoop": {
-        "added": {},
+        "added": {
+          "peanut-butter-chocolate-chip": [
+            "quebec"
+          ]
+        },
         "removed": {
-          "ferrero-rocher": {
-            "name": "Ferrero Rocher",
+          "vegan-after-eight": {
+            "name": "Vegan After Eight",
             "storeIds": [
-              "fraser",
-              "quebec",
-              "northvan"
+              "quebec"
             ]
           }
         }
       },
       "pint": {
         "added": {},
-        "removed": {
-          "vegan-after-eight": {
-            "name": "Vegan After Eight",
-            "storeIds": [
-              "quebec",
-              "northvan"
-            ]
-          }
-        }
+        "removed": {}
       },
       "sandwich": {
-        "added": {
-          "vegan-hot-chocolate-cookie-crunch-sammie": [
-            "fraser"
-          ]
-        },
-        "removed": {
-          "vegan-grasshopper-pie-sammie": {
-            "name": "Vegan Grasshopper Pie Sammie",
-            "storeIds": [
-              "fraser"
-            ]
-          }
-        }
+        "added": {},
+        "removed": {}
       }
     }
   },
   "counts": {
-    "totalItems": 21,
-    "iceCreamFlavors": 15,
-    "scoopItems": 15,
+    "totalItems": 22,
+    "iceCreamFlavors": 16,
+    "scoopItems": 16,
     "pintItems": 15,
     "sandwichItems": 6,
     "sandwichOnlyItems": 6
