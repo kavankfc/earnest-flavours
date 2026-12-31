@@ -22,7 +22,10 @@
     "scoopStores": [
       "quebec"
     ],
-    "pintStores": [],
+    "pintStores": [
+      "fraser",
+      "quebec"
+    ],
     "sandwichStores": [],
     "description": "Natural peanut butter and velvety milk chocolate flakes give this decadent flavour the perfect blend of salty, nutty richness and smooth sweet chocolate – it hits all the spots!"
   },
@@ -31,7 +34,6 @@
     "name": "Vegan After Eight",
     "isVegan": true,
     "scoopStores": [
-      "fraser",
       "frances"
     ],
     "pintStores": [
@@ -39,6 +41,19 @@
     ],
     "sandwichStores": [],
     "description": "Crunchy chocolate and soft peppermint evoke the texture and flavour of the classic holiday treat! House-made peppermint fondant is enrobed in dark chocolate, before being generously sprinkled throughout a smooth mint-chocolate base, with sunflower butter added for depth and creaminess."
+  },
+  {
+    "id": "vegan-mixed-berry-crumble",
+    "name": "Vegan Mixed Berry Crumble",
+    "isVegan": true,
+    "scoopStores": [
+      "fraser"
+    ],
+    "pintStores": [
+      "fraser"
+    ],
+    "sandwichStores": [],
+    "description": "Refreshingly fruity to brighten up these cold winter days! Local strawberries, blackberries, blueberries, and raspberries cooked into a luscious compote, and swirled through our oat-coconut base, along with clusters of oat crumble – this flavour is like berry crumble a la mode!"
   },
   {
     "id": "chocolate",
@@ -343,7 +358,6 @@
     "scoopStores": [],
     "pintStores": [],
     "sandwichStores": [
-      "quebec",
       "frances",
       "northvan"
     ],
@@ -356,7 +370,8 @@
     "scoopStores": [],
     "pintStores": [],
     "sandwichStores": [
-      "fraser"
+      "fraser",
+      "quebec"
     ],
     "description": "Like an oreo cookie dipped in hot chocolate! Rich chocolate ice cream is sprinkled with chocolate cookie crumble chunks and fluffy vegan marshmallows. Topped with a layer of fudge sauce and even more marshmallows and cookie crumb – this sammie is a delectable mix of textures, perfect for any chocolate lover!"
   }

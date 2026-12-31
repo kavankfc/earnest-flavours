@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2026-12-30T03:35:30.980Z",
+  "lastUpdatedAt": "2026-12-31T00:41:54.283Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 28, 2026 at 12pm",
-    "quebec": "Last updated December 29, 2026 at 12pm",
-    "frances": "Last updated December 27, 2026 at 12pm",
-    "northvan": "Last updated December 28, 2026 at 12pm"
+    "fraser": "Last updated December 30, 2026 at 12pm",
+    "quebec": "Last updated December 30, 2026 at 12pm",
+    "frances": "Last updated December 30, 2026 at 12pm",
+    "northvan": "Last updated December 30, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 27, 2026 at 12pm|fraser:Last updated December 28, 2026 at 12pm|northvan:Last updated December 28, 2026 at 12pm|quebec:Last updated December 29, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 30, 2026 at 12pm|fraser:Last updated December 30, 2026 at 12pm|northvan:Last updated December 30, 2026 at 12pm|quebec:Last updated December 30, 2026 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,10 +15,11 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-28",
-    "observedAt": "2026-12-29T04:46:13.675Z",
+    "baselineDay": "2026-12-29",
+    "observedAt": "2026-12-30T03:35:30.980Z",
     "flavorNamesByFlavorId": {
       "ferrero-rocher": "Ferrero Rocher",
+      "peanut-butter-chocolate-chip": "Peanut Butter Chocolate Chip",
       "vegan-after-eight": "Vegan After Eight",
       "chocolate": "Chocolate",
       "cookies-cream": "Cookies + Cream",
@@ -45,9 +46,11 @@
         "ferrero-rocher": [
           "frances"
         ],
+        "peanut-butter-chocolate-chip": [
+          "quebec"
+        ],
         "vegan-after-eight": [
           "fraser",
-          "quebec",
           "frances"
         ],
         "chocolate": [
@@ -248,39 +251,58 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-29",
-    "previousDay": "2026-12-28",
+    "currentDay": "2026-12-30",
+    "previousDay": "2026-12-29",
     "servingTypes": {
       "scoop": {
         "added": {
-          "peanut-butter-chocolate-chip": [
-            "quebec"
+          "vegan-mixed-berry-crumble": [
+            "fraser"
           ]
         },
         "removed": {
           "vegan-after-eight": {
             "name": "Vegan After Eight",
             "storeIds": [
-              "quebec"
+              "fraser"
             ]
           }
         }
       },
       "pint": {
-        "added": {},
+        "added": {
+          "peanut-butter-chocolate-chip": [
+            "fraser",
+            "quebec"
+          ],
+          "vegan-mixed-berry-crumble": [
+            "fraser"
+          ]
+        },
         "removed": {}
       },
       "sandwich": {
-        "added": {},
-        "removed": {}
+        "added": {
+          "vegan-hot-chocolate-cookie-crunch-sammie": [
+            "quebec"
+          ]
+        },
+        "removed": {
+          "vegan-grasshopper-pie-sammie": {
+            "name": "Vegan Grasshopper Pie Sammie",
+            "storeIds": [
+              "quebec"
+            ]
+          }
+        }
       }
     }
   },
   "counts": {
-    "totalItems": 22,
-    "iceCreamFlavors": 16,
-    "scoopItems": 16,
-    "pintItems": 15,
+    "totalItems": 23,
+    "iceCreamFlavors": 17,
+    "scoopItems": 17,
+    "pintItems": 17,
     "sandwichItems": 6,
     "sandwichOnlyItems": 6
   }
