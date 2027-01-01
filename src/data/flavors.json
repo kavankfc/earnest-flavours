@@ -8,8 +8,6 @@
     ],
     "pintStores": [
       "fraser",
-      "quebec",
-      "frances",
       "northvan"
     ],
     "sandwichStores": [],
@@ -20,6 +18,7 @@
     "name": "Peanut Butter Chocolate Chip",
     "isVegan": false,
     "scoopStores": [
+      "fraser",
       "quebec"
     ],
     "pintStores": [
@@ -36,9 +35,7 @@
     "scoopStores": [
       "frances"
     ],
-    "pintStores": [
-      "frances"
-    ],
+    "pintStores": [],
     "sandwichStores": [],
     "description": "Crunchy chocolate and soft peppermint evoke the texture and flavour of the classic holiday treat! House-made peppermint fondant is enrobed in dark chocolate, before being generously sprinkled throughout a smooth mint-chocolate base, with sunflower butter added for depth and creaminess."
   },
@@ -239,7 +236,6 @@
     "pintStores": [
       "fraser",
       "quebec",
-      "frances",
       "northvan"
     ],
     "sandwichStores": [],
@@ -303,28 +299,6 @@
     "description": "An Earnest Ice Cream original, made from day one and remains a favourite and top-seller. Roasted, salted BC hazelnuts in Whiskey ice cream base. A smooth, boozy flavour with a buttery crunch."
   },
   {
-    "id": "baklava-sammie",
-    "name": "Baklava Sammie",
-    "isVegan": false,
-    "scoopStores": [],
-    "pintStores": [],
-    "sandwichStores": [
-      "northvan"
-    ],
-    "description": "Fluffy vanilla cake paired with our Baklava Ice Cream – buttery layers of phyllo pastry and nuggets of spiced nuts are generously scattered through a lightly spiced honey base. Like a slice of honey-drenched baklava made into an ice cream sammie!"
-  },
-  {
-    "id": "chocolate-amaretto-sammie",
-    "name": "Chocolate Amaretto Sammie",
-    "isVegan": false,
-    "scoopStores": [],
-    "pintStores": [],
-    "sandwichStores": [
-      "northvan"
-    ],
-    "description": "This flavour is perfect for amaretto lovers! Our amaretto ice cream paired with chocolate chips all sandwiched between chocolate cake and finished with a thin layer of amaretto-fudge sauce. A hint of almond extract adds extra depth, but worry not – it’s made with other natural flavours and does not contain almonds! Amaretto dregs are sourced through our friends at Sons of Vancouver Distillery."
-  },
-  {
     "id": "classic-sammie",
     "name": "Classic Sammie",
     "isVegan": false,
@@ -347,7 +321,8 @@
     "sandwichStores": [
       "fraser",
       "quebec",
-      "frances"
+      "frances",
+      "northvan"
     ],
     "description": "A pumpkin spice treat for our cheesecake lovers to celebrate the holiday season! Spiced pumpkin base is swirled with chunks of rich cheesecake and sealed between soft vanilla cake with a sweet caramel sauce. Spiced and sweet with a bite of cheesy goodness!"
   },
