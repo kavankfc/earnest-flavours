@@ -1,13 +1,13 @@
 {
-  "lastUpdatedAt": "2027-01-01T00:59:00.852Z",
+  "lastUpdatedAt": "2027-01-02T00:57:31.921Z",
   "source": "https://earnesticecream.com",
   "sourceLastUpdatedByStore": {
-    "fraser": "Last updated December 31, 2026 at 12pm",
-    "quebec": "Last updated December 30, 2026 at 12pm",
+    "fraser": "Last updated January 1, 2027 at 12pm",
+    "quebec": "Last updated January 1, 2027 at 12pm",
     "frances": "Last updated December 31, 2026 at 12pm",
     "northvan": "Last updated December 30, 2026 at 12pm"
   },
-  "sourceLastUpdatedSignature": "frances:Last updated December 31, 2026 at 12pm|fraser:Last updated December 31, 2026 at 12pm|northvan:Last updated December 30, 2026 at 12pm|quebec:Last updated December 30, 2026 at 12pm",
+  "sourceLastUpdatedSignature": "frances:Last updated December 31, 2026 at 12pm|fraser:Last updated January 1, 2027 at 12pm|northvan:Last updated December 30, 2026 at 12pm|quebec:Last updated January 1, 2027 at 12pm",
   "stores": {
     "fraser": "https://earnesticecream.com/locations/fraser-st/",
     "quebec": "https://earnesticecream.com/locations/quebec-st/",
@@ -15,8 +15,8 @@
     "northvan": "https://earnesticecream.com/locations/north-van/"
   },
   "previousDayBaselineSnapshot": {
-    "baselineDay": "2026-12-30",
-    "observedAt": "2026-12-31T00:41:54.283Z",
+    "baselineDay": "2026-12-31",
+    "observedAt": "2027-01-01T00:59:00.852Z",
     "flavorNamesByFlavorId": {
       "ferrero-rocher": "Ferrero Rocher",
       "peanut-butter-chocolate-chip": "Peanut Butter Chocolate Chip",
@@ -35,8 +35,6 @@
       "vegan-oat-nog-latte": "Vegan Oat Nog Latte",
       "vegan-raspberry": "Vegan Raspberry",
       "whiskey-hazelnut": "Whiskey Hazelnut",
-      "baklava-sammie": "Baklava Sammie",
-      "chocolate-amaretto-sammie": "Chocolate Amaretto Sammie",
       "classic-sammie": "Classic Sammie",
       "pumpkin-cheesecake-sammies": "Pumpkin Cheesecake Sammies",
       "vegan-grasshopper-pie-sammie": "Vegan Grasshopper Pie Sammie",
@@ -48,6 +46,7 @@
           "frances"
         ],
         "peanut-butter-chocolate-chip": [
+          "fraser",
           "quebec"
         ],
         "vegan-after-eight": [
@@ -138,16 +137,11 @@
       "pint": {
         "ferrero-rocher": [
           "fraser",
-          "quebec",
-          "frances",
           "northvan"
         ],
         "peanut-butter-chocolate-chip": [
           "fraser",
           "quebec"
-        ],
-        "vegan-after-eight": [
-          "frances"
         ],
         "vegan-mixed-berry-crumble": [
           "fraser"
@@ -209,7 +203,6 @@
         "vegan-cookies-cream": [
           "fraser",
           "quebec",
-          "frances",
           "northvan"
         ],
         "vegan-oat-nog-latte": [
@@ -232,12 +225,6 @@
         ]
       },
       "sandwich": {
-        "baklava-sammie": [
-          "northvan"
-        ],
-        "chocolate-amaretto-sammie": [
-          "northvan"
-        ],
         "classic-sammie": [
           "fraser",
           "quebec",
@@ -247,7 +234,8 @@
         "pumpkin-cheesecake-sammies": [
           "fraser",
           "quebec",
-          "frances"
+          "frances",
+          "northvan"
         ],
         "vegan-grasshopper-pie-sammie": [
           "frances",
@@ -261,35 +249,98 @@
     }
   },
   "previousDayAvailabilityDiff": {
-    "currentDay": "2026-12-31",
-    "previousDay": "2026-12-30",
+    "currentDay": "2027-01-01",
+    "previousDay": "2026-12-31",
     "servingTypes": {
       "scoop": {
         "added": {
+          "basque-cheesecake": [
+            "fraser",
+            "quebec",
+            "frances"
+          ],
+          "blackberry-coriander": [
+            "fraser",
+            "quebec",
+            "frances"
+          ],
           "peanut-butter-chocolate-chip": [
-            "fraser"
+            "frances"
+          ],
+          "vegan-mixed-berry-crumble": [
+            "quebec",
+            "frances"
+          ],
+          "vegan-toasted-coconut": [
+            "fraser",
+            "quebec",
+            "frances"
           ]
         },
-        "removed": {}
+        "removed": {
+          "strawberry": {
+            "name": "Strawberry",
+            "storeIds": [
+              "frances"
+            ]
+          },
+          "vegan-raspberry": {
+            "name": "Vegan Raspberry",
+            "storeIds": [
+              "frances"
+            ]
+          },
+          "ferrero-rocher": {
+            "name": "Ferrero Rocher",
+            "storeIds": [
+              "frances"
+            ]
+          }
+        }
       },
       "pint": {
-        "added": {},
+        "added": {
+          "basque-cheesecake": [
+            "fraser",
+            "quebec",
+            "frances"
+          ],
+          "blackberry-coriander": [
+            "fraser",
+            "quebec",
+            "frances"
+          ],
+          "peanut-butter-chocolate-chip": [
+            "frances"
+          ],
+          "vegan-mixed-berry-crumble": [
+            "quebec",
+            "frances"
+          ],
+          "vegan-toasted-coconut": [
+            "fraser",
+            "quebec",
+            "frances"
+          ],
+          "vegan-cookies-cream": [
+            "frances"
+          ]
+        },
         "removed": {
           "ferrero-rocher": {
             "name": "Ferrero Rocher",
             "storeIds": [
-              "quebec",
-              "frances"
+              "fraser"
             ]
           },
-          "vegan-cookies-cream": {
-            "name": "Vegan Cookies + Cream",
+          "strawberry": {
+            "name": "Strawberry",
             "storeIds": [
               "frances"
             ]
           },
-          "vegan-after-eight": {
-            "name": "Vegan After Eight",
+          "vegan-raspberry": {
+            "name": "Vegan Raspberry",
             "storeIds": [
               "frances"
             ]
@@ -297,33 +348,16 @@
         }
       },
       "sandwich": {
-        "added": {
-          "pumpkin-cheesecake-sammies": [
-            "northvan"
-          ]
-        },
-        "removed": {
-          "baklava-sammie": {
-            "name": "Baklava Sammie",
-            "storeIds": [
-              "northvan"
-            ]
-          },
-          "chocolate-amaretto-sammie": {
-            "name": "Chocolate Amaretto Sammie",
-            "storeIds": [
-              "northvan"
-            ]
-          }
-        }
+        "added": {},
+        "removed": {}
       }
     }
   },
   "counts": {
-    "totalItems": 21,
-    "iceCreamFlavors": 17,
-    "scoopItems": 17,
-    "pintItems": 16,
+    "totalItems": 24,
+    "iceCreamFlavors": 20,
+    "scoopItems": 19,
+    "pintItems": 19,
     "sandwichItems": 4,
     "sandwichOnlyItems": 4
   }

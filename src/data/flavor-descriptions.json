@@ -25,6 +25,11 @@
     "description": "Fluffy vanilla cake paired with our Baklava Ice Cream – buttery layers of phyllo pastry and nuggets of spiced nuts are generously scattered through a lightly spiced honey base. Like a slice of honey-drenched baklava made into an ice cream sammie!"
   },
   {
+    "id": "basque-cheesecake",
+    "name": "Basque Cheesecake",
+    "description": "A relatively modern classic of Spanish origin – caramelized cheesecake flavour with a rich, custardy texture. House-made basque cheesecake chunks are swirled through a light vanilla base to allow the roasty caramel flavour to shine!"
+  },
+  {
     "id": "birthday-cake",
     "name": "Birthday Cake",
     "description": "What’s better than birthday cake with ice cream? Birthday cake IN ice cream! Bites of house-made cake throughout pink vanilla ice cream, complete with naturally coloured sprinkles. Happy birthday to us!"

@@ -1,13 +1,44 @@
 [
   {
-    "id": "ferrero-rocher",
-    "name": "Ferrero Rocher",
+    "id": "basque-cheesecake",
+    "name": "Basque Cheesecake",
     "isVegan": false,
     "scoopStores": [
+      "fraser",
+      "quebec",
       "frances"
     ],
     "pintStores": [
       "fraser",
+      "quebec",
+      "frances"
+    ],
+    "sandwichStores": [],
+    "description": "A relatively modern classic of Spanish origin – caramelized cheesecake flavour with a rich, custardy texture. House-made basque cheesecake chunks are swirled through a light vanilla base to allow the roasty caramel flavour to shine!"
+  },
+  {
+    "id": "blackberry-coriander",
+    "name": "Blackberry Coriander",
+    "isVegan": false,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "frances"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "frances"
+    ],
+    "sandwichStores": [],
+    "description": "Organic coriander (from Gathering Place Trading) brings light citrus and nutty notes to the base, while BC Blackberries (from Mandair Farms) add a fresh fruity pop. Swirled together, these flavours compliment each other to create wonderfully bright ice cream perfect for those who love fruit and citrus."
+  },
+  {
+    "id": "ferrero-rocher",
+    "name": "Ferrero Rocher",
+    "isVegan": false,
+    "scoopStores": [],
+    "pintStores": [
       "northvan"
     ],
     "sandwichStores": [],
@@ -19,14 +50,33 @@
     "isVegan": false,
     "scoopStores": [
       "fraser",
-      "quebec"
+      "quebec",
+      "frances"
     ],
     "pintStores": [
       "fraser",
-      "quebec"
+      "quebec",
+      "frances"
     ],
     "sandwichStores": [],
     "description": "Natural peanut butter and velvety milk chocolate flakes give this decadent flavour the perfect blend of salty, nutty richness and smooth sweet chocolate – it hits all the spots!"
+  },
+  {
+    "id": "strawberry",
+    "name": "Strawberry",
+    "isVegan": false,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "northvan"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "Local strawberries from Mandair Farms are picked at the peak of the season and frozen to preserve their vibrant fruitiness to enjoy in winter. We add a touch of white balsamic to enhance and balance the natural sweetness of the strawberries. A must try for fans of strawberry ice cream!"
   },
   {
     "id": "vegan-after-eight",
@@ -44,13 +94,51 @@
     "name": "Vegan Mixed Berry Crumble",
     "isVegan": true,
     "scoopStores": [
-      "fraser"
+      "fraser",
+      "quebec",
+      "frances"
     ],
     "pintStores": [
-      "fraser"
+      "fraser",
+      "quebec",
+      "frances"
     ],
     "sandwichStores": [],
     "description": "Refreshingly fruity to brighten up these cold winter days! Local strawberries, blackberries, blueberries, and raspberries cooked into a luscious compote, and swirled through our oat-coconut base, along with clusters of oat crumble – this flavour is like berry crumble a la mode!"
+  },
+  {
+    "id": "vegan-raspberry",
+    "name": "Vegan Raspberry",
+    "isVegan": true,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "northvan"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "northvan"
+    ],
+    "sandwichStores": [],
+    "description": "One of our original vegan flavours. Local raspberries from Mandair Farms pureed and blended into our signature vegan coconut base – it’s bright, tart, refreshing and looks as good as it tastes."
+  },
+  {
+    "id": "vegan-toasted-coconut",
+    "name": "Vegan Toasted Coconut",
+    "isVegan": true,
+    "scoopStores": [
+      "fraser",
+      "quebec",
+      "frances"
+    ],
+    "pintStores": [
+      "fraser",
+      "quebec",
+      "frances"
+    ],
+    "sandwichStores": [],
+    "description": "The vegan version of our beloved toasted coconut ice cream. Desiccated coconut is toasted in house, supplying a depth of nutty flavour. Coconut extract is added to pack in those wonderful tropical tasting notes. Creamy coconut bliss!"
   },
   {
     "id": "chocolate",
@@ -186,25 +274,6 @@
     "description": "A classic for good reason. We’ve been making this one since day one and it remains a favourite still. Deeply caramelized sugar mixed with cream and salt from Vancouver Island Sea Salt Co. Its rich, creamly and buttery and the perfect balance of salty and sweet."
   },
   {
-    "id": "strawberry",
-    "name": "Strawberry",
-    "isVegan": false,
-    "scoopStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "Local strawberries from Mandair Farms are picked at the peak of the season and frozen to preserve their vibrant fruitiness to enjoy in winter. We add a touch of white balsamic to enhance and balance the natural sweetness of the strawberries. A must try for fans of strawberry ice cream!"
-  },
-  {
     "id": "tahitian-vanilla",
     "name": "Tahitian Vanilla",
     "isVegan": false,
@@ -236,6 +305,7 @@
     "pintStores": [
       "fraser",
       "quebec",
+      "frances",
       "northvan"
     ],
     "sandwichStores": [],
@@ -259,25 +329,6 @@
     ],
     "sandwichStores": [],
     "description": "Lightly spiced and deliciously creamy eggnog base is rippled with a sweet yet strong coffee swirl. This flavour will taste just like your holiday morning coffee, just a bit colder!"
-  },
-  {
-    "id": "vegan-raspberry",
-    "name": "Vegan Raspberry",
-    "isVegan": true,
-    "scoopStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "pintStores": [
-      "fraser",
-      "quebec",
-      "frances",
-      "northvan"
-    ],
-    "sandwichStores": [],
-    "description": "One of our original vegan flavours. Local raspberries from Mandair Farms pureed and blended into our signature vegan coconut base – it’s bright, tart, refreshing and looks as good as it tastes."
   },
   {
     "id": "whiskey-hazelnut",
